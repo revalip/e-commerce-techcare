@@ -735,6 +735,60 @@ export const mockProducts = [
     ulasan: 54
   },
   {
+    id: 22,
+    brand: 'ASUS',
+    nama: 'ASUS VivoBook 14 X442UF (Core i5-8250U / MX130)',
+    slug: 'asus-vivobook-14-x442uf-second',
+    tagline: 'CORE I5 GEN 8 • NVIDIA MX130 2GB',
+    kondisi: 'Grade A • Mulus 94%',
+    garansi: 'Garansi Toko 30 Hari',
+    qcSummary: 'Lulus 30 Titik QC • Battery Health 86% • Thermal Repasted',
+    harga: 3200000,
+    hargaCoret: 4100000,
+    diskonPersen: 22,
+    stok: 4,
+    beratGram: 1800,
+    koleksi: 'Laptop Second',
+    koleksiSlug: 'laptop-second',
+    gambar: [
+      '/assets/products/asus-vivobook-x442uf.png'
+    ],
+    varianWarna: [
+      {
+        nama: 'Star Grey',
+        hex: '#4b5563',
+        gambar: '/assets/products/asus-vivobook-x442uf.png',
+        gallery: [
+          '/assets/products/asus-vivobook-x442uf.png'
+        ]
+      }
+    ],
+    specOptions: {
+      ram: [
+        { label: 'RAM 8GB DDR4', priceDelta: 0 },
+        { label: 'RAM 12GB DDR4', priceDelta: 250000 },
+        { label: 'RAM 16GB DDR4', priceDelta: 450000 }
+      ],
+      ssd: [
+        { label: 'SSD 256GB SATA', priceDelta: 0 },
+        { label: 'SSD 512GB SATA', priceDelta: 300000 }
+      ]
+    },
+    specRangeLabel: 'RAM 8-16GB • SSD 256-512GB',
+    deskripsi: 'Laptop ASUS VivoBook 14 X442UF dengan prosesor Intel Core i5-8250U (4 Core / 8 Thread) dan kartu grafis diskrit NVIDIA GeForce MX130 2GB GDDR5. Cocok untuk kuliah, kerja kantoran, desain ringan, dan multitasking harian.',
+    fitur: [
+      'Intel Core i5-8250U (1.60 GHz up to 3.40 GHz, 4 Core / 8 Thread)',
+      'NVIDIA GeForce MX130 2GB GDDR5 VRAM untuk grafis & editing ringan',
+      'Layar 14.0" FHD (1920x1080) LED-backlit Anti-Glare Panel',
+      'Port lengkap: USB 3.1 Type-C, USB 3.0, USB 2.0, HDMI, VGA, RJ45 LAN, SD Card Reader',
+      'Audio stereo dengan teknologi ASUS SonicMaster',
+      'Termasuk charger original & garansi toko 30 hari dari TECHCARE'
+    ],
+    isBestseller: false,
+    rating: 4.8,
+    ulasan: 42
+  },
+  {
     id: 8,
     brand: 'LG ULTRAGEAR',
     nama: 'LG UltraGear 27" IPS 144Hz Monitor',
