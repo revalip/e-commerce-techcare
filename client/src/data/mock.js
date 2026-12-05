@@ -684,6 +684,57 @@ export const mockProducts = [
     ulasan: 86
   },
   {
+    id: 21,
+    brand: 'GEONIX',
+    nama: 'Geonix Supersonic1000 NVMe M.2 2280 SSD 128GB',
+    slug: 'geonix-supersonic1000-nvme-128gb-ssd',
+    tagline: 'M.2 2280 PCIE NVME • 5 YEARS WARRANTY',
+    kondisi: 'Baru • Garansi Resmi 5 Tahun',
+    garansi: 'Garansi Resmi Geonix 5 Tahun / Tukar Unit TECHCARE',
+    qcSummary: 'Read up to 2.400 MB/s • Write up to 1.900 MB/s • 3D NAND SLC Cache • M.2 2280',
+    harga: 275000,
+    hargaCoret: 350000,
+    diskonPersen: 21,
+    stok: 25,
+    beratGram: 50,
+    koleksi: 'SSD & Storage',
+    koleksiSlug: 'ssd-storage',
+    gambar: [
+      '/assets/products/geonix-ssd-128gb-nvme.jpg'
+    ],
+    varianWarna: [
+      {
+        nama: 'Stealth Black PCB',
+        hex: '#18181b',
+        gambar: '/assets/products/geonix-ssd-128gb-nvme.jpg',
+        gallery: [
+          '/assets/products/geonix-ssd-128gb-nvme.jpg'
+        ]
+      }
+    ],
+    specOptions: {
+      ssd: [
+        { label: '128GB NVMe', priceDelta: 0 }
+      ],
+      tier: [
+        { label: 'PCIe NVMe M.2 2280', priceDelta: 0 }
+      ]
+    },
+    specRangeLabel: '128GB • M.2 2280 NVMe',
+    deskripsi: 'SSD M.2 2280 NVMe PCIe Geonix seri Supersonic1000 kapasitas 128GB. Cocok untuk upgrade sistem operasi laptop atau PC desktop agar booting Windows dan buka-tutup aplikasi jauh lebih cepat dibanding SSD SATA maupun HDD.',
+    fitur: [
+      'Model SUPERSONIC1000 Form Factor M.2 2280 PCIe NVMe interface berkecepatan tinggi',
+      'Kecepatan Sequential Read hingga 2.400 MB/s & Write hingga 1.900 MB/s',
+      'Menggunakan teknologi 3D NAND Flash dengan dukungan SLC Caching',
+      'Konsumsi daya efisien (Rated DC +3.3V - 2.91A), cocok untuk laptop & PC ringkas',
+      'Gratis instalasi OS Windows 11/10 jika pasang di workshop TECHCARE',
+      'Garansi 5 Tahun (sesuai label resmi) + dukungan tukar unit cepat TECHCARE'
+    ],
+    isBestseller: false,
+    rating: 4.8,
+    ulasan: 54
+  },
+  {
     id: 8,
     brand: 'LG ULTRAGEAR',
     nama: 'LG UltraGear 27" IPS 144Hz Monitor',

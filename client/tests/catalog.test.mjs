@@ -139,6 +139,16 @@ test('Foresee OEM SSD (id: 20) meets 128GB (350k) and 256GB (625k) pricing requi
   assert.ok(foresee.qcSummary.includes('Health'), 'Foresee qcSummary must include health metrics');
 });
 
+test('Geonix Supersonic1000 NVMe SSD (id: 21) has valid 128GB M.2 2280 specs and authentic photo', () => {
+  const geonix = mockProducts.find((p) => p.id === 21);
+  assert.ok(geonix, 'Geonix Supersonic1000 NVMe SSD must exist in catalog');
+  assert.strictEqual(geonix.brand, 'GEONIX');
+  assert.strictEqual(geonix.koleksiSlug, 'ssd-storage');
+  assert.strictEqual(geonix.harga, 275000, 'Geonix 128GB NVMe price must be 275.000');
+  assert.ok(geonix.gambar.includes('/assets/products/geonix-ssd-128gb-nvme.jpg'), 'Missing Geonix 128GB NVMe photo');
+  assert.ok(Array.isArray(geonix.specOptions?.ssd) && geonix.specOptions.ssd.some((o) => o.label.includes('128GB')));
+});
+
 test('all catalog image assets exist on disk with zero external store watermarks or invalid paths', () => {
   const forbiddenStoreWatermarks = [
     'yooung',

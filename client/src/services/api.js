@@ -23,9 +23,9 @@ const delay = (min = 120, max = 240) => {
   return new Promise((resolve) => setTimeout(resolve, ms));
 };
 
-// Versioned storage keys (v13) cache-busting URL baru Kingston FURY Module & V-GeN Platinum Clean
+// Versioned storage keys (v14) cache-busting penambahan produk Geonix Supersonic1000 NVMe 128GB
 const STORAGE_KEYS = {
-  PRODUCTS: 'techcare_products_v13',
+  PRODUCTS: 'techcare_products_v14',
   COLLECTIONS: 'techcare_collections_v13',
   DISCOUNTS: 'techcare_discounts_v13',
   ORDERS: 'techcare_orders_v13'
