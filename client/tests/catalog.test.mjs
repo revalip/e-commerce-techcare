@@ -149,6 +149,15 @@ test('Geonix Supersonic1000 NVMe SSD (id: 21) has valid 128GB M.2 2280 specs and
   assert.ok(Array.isArray(geonix.specOptions?.ssd) && geonix.specOptions.ssd.some((o) => o.label.includes('128GB')));
 });
 
+test('ASUS VivoBook 14 X442UF (id: 22) has valid specs, 3.200.000 price, and authentic photo', () => {
+  const asus = mockProducts.find((p) => p.id === 22);
+  assert.ok(asus, 'ASUS VivoBook 14 X442UF must exist in catalog');
+  assert.strictEqual(asus.brand, 'ASUS');
+  assert.strictEqual(asus.koleksiSlug, 'laptop-second');
+  assert.strictEqual(asus.harga, 3200000, 'ASUS VivoBook 14 X442UF price must be 3.200.000');
+  assert.ok(asus.gambar.includes('/assets/products/asus-vivobook-x442uf.png'), 'Missing ASUS VivoBook 14 X442UF photo');
+});
+
 test('all catalog image assets exist on disk with zero external store watermarks or invalid paths', () => {
   const forbiddenStoreWatermarks = [
     'yooung',
