@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { mockProducts } from '../src/data/mock.js';
+import { mockProducts, mockCollections } from '../src/data/mock.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -223,5 +223,15 @@ test('catalog descriptions and titles contain zero references to external store 
         `Product ${product.nama} contains third-party store reference: ${kw}`
       );
     }
+  }
+});
+
+test('every product koleksiSlug maps to an existing collection in mockCollections', () => {
+  const validSlugs = new Set(mockCollections.map((c) => c.slug));
+  for (const product of mockProducts) {
+    assert.ok(
+      validSlugs.has(product.koleksiSlug),
+      `Product ${product.nama} has unknown koleksiSlug: ${product.koleksiSlug}`
+    );
   }
 });
