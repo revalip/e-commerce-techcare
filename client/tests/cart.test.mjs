@@ -83,3 +83,12 @@ test('calculateSubtotal computes Geonix 128GB NVMe SSD and RAM upgrade bundle ac
   assert.strictEqual(calculateCartWeightGram(bundle), 220);
   assert.strictEqual(getBillableWeightKg(calculateCartWeightGram(bundle)), 1);
 });
+
+test('calculateSubtotal computes ASUS VivoBook 14 X442UF with RAM 16GB and SSD 512GB upgrades', () => {
+  const laptopWithUpgrade = [
+    { harga: 3200000, ramPriceDelta: 250000, ssdPriceDelta: 300000, beratGram: 1800, quantity: 1 }
+  ];
+  assert.strictEqual(calculateSubtotal(laptopWithUpgrade), 3750000);
+  assert.strictEqual(calculateCartWeightGram(laptopWithUpgrade), 1800);
+  assert.strictEqual(getBillableWeightKg(calculateCartWeightGram(laptopWithUpgrade)), 2);
+});
