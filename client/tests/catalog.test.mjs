@@ -13,13 +13,22 @@ test('catalog contains active products with valid structures', () => {
   assert.ok(mockProducts.length >= 10, 'Expected at least 10 catalog products');
 
   const seenIds = new Set();
+  const seenSlugs = new Set();
   for (const product of mockProducts) {
     assert.ok(product.id, 'Product must have an id');
     assert.ok(!seenIds.has(product.id), `Duplicate product id found: ${product.id}`);
     seenIds.add(product.id);
 
+    assert.ok(product.slug && product.slug.trim().length > 0, `Product ${product.id} missing slug`);
+    assert.ok(!seenSlugs.has(product.slug), `Duplicate product slug found: ${product.slug}`);
+    seenSlugs.add(product.slug);
+
     assert.ok(product.nama && product.nama.trim().length > 0, `Product ${product.id} missing name`);
     assert.ok(typeof product.harga === 'number' && product.harga > 0, `Product ${product.id} invalid price`);
+    assert.ok(typeof product.stok === 'number' && product.stok >= 0, `Product ${product.id} invalid stock`);
+    if (typeof product.hargaCoret === 'number') {
+      assert.ok(product.hargaCoret >= product.harga, `Product ${product.id} hargaCoret must be >= harga`);
+    }
     assert.ok(Array.isArray(product.gambar) && product.gambar.length > 0, `Product ${product.id} missing images`);
   }
 });
