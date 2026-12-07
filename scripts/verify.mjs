@@ -139,7 +139,11 @@ await test('Katalog demo mencakup 5 brand utama (ASUS, Logitech, Lenovo, Fantech
   const geonixSsd = mockProducts.find((p) => p.id === 21);
   assert.ok(geonixSsd && geonixSsd.koleksiSlug === 'ssd-storage', 'Produk Geonix 128GB NVMe harus masuk kategori ssd-storage');
 
+  const seenSlugs = new Set();
   for (const p of mockProducts) {
+    assert.ok(p.slug && !seenSlugs.has(p.slug), `Slug produk ${p.nama} harus ada dan unik`);
+    seenSlugs.add(p.slug);
+    assert.ok(typeof p.stok === 'number' && p.stok >= 0, `Stok ${p.nama} tidak boleh negatif`);
     assert.ok(p.beratGram > 0, `Produk ${p.nama} harus punya beratGram`);
     assert.ok(p.harga > 0 && p.harga < 10000000, `Harga ${p.nama} harus valid < 10jt`);
     for (const img of p.gambar) {
