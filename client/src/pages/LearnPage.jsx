@@ -23,8 +23,8 @@ export default function LearnPage({ onExploreShop }) {
     {
       step: '03',
       icon: HardDrive,
-      title: 'Kesehatan SSD NVMe Minimal 97%',
-      desc: 'SSD NVMe Gen4 mempercepat booting hingga di bawah 10 detik. Kami hanya menyediakan SSD dengan Health terverifikasi minimal 97% via CrystalDiskInfo dan bebas bad sector.'
+      title: 'Pilihan SSD SATA & M.2 NVMe Teruji',
+      desc: 'SSD M.2 NVMe (seperti Samsung 990 PRO, Foresee OEM, dan Geonix Supersonic1000 128GB) mempercepat booting hingga di bawah 10 detik. Pastikan slot laptop mendukung PCIe NVMe atau pilih SSD SATA 2.5" untuk laptop generasi lama.'
     },
     {
       step: '04',

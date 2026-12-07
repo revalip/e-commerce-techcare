@@ -40,7 +40,7 @@ export default function AboutPage({ onExploreShop }) {
     {
       icon: Cpu,
       title: 'Upgrade RAM & SSD',
-      desc: 'Tersedia RAM DDR4/DDR5 dan SSD NVMe yang sudah lolos uji MemTest86 serta CrystalDiskInfo. Pemasangan gratis di workshop.'
+      desc: 'Tersedia RAM DDR4/DDR5 serta SSD SATA 2.5" dan M.2 NVMe (Samsung, Foresee, Geonix) yang lolos uji MemTest86 dan CrystalDiskInfo. Pemasangan gratis di workshop.'
     },
     {
       icon: HardDrive,
