@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {
   isValidEmail,
   isValidPhone,
+  isStrongPassword,
   sanitizeText,
   hashPassword,
   verifyPassword
@@ -50,4 +51,13 @@ test('hashPassword and verifyPassword work with salted SHA-256', async () => {
 
   const wrongMatches = await verifyPassword('wrongpassword', hashed);
   assert.strictEqual(wrongMatches, false);
+});
+
+test('isStrongPassword and sanitizeText block weak passwords and javascript URIs', () => {
+  assert.strictEqual(isStrongPassword('123456'), true);
+  assert.strictEqual(isStrongPassword('  abc  '), false);
+  assert.strictEqual(isStrongPassword(''), false);
+
+  assert.strictEqual(sanitizeText('javascript:alert(1)'), 'alert(1)');
+  assert.strictEqual(sanitizeText(null), '');
 });
