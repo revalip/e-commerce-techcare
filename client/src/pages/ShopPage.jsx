@@ -18,7 +18,7 @@ import FilterSheet from '../components/FilterSheet';
 
 /**
  * Apple.com/id Simplified Catalog (Max 3 control rows before products):
- * - Header: Giant "Katalog" + 1 plain grey line ("13 unit tersedia"), zero mono/pills.
+ * - Header: Giant "Katalog" + 1 plain grey line ("22 unit tersedia"), zero mono/pills.
  * - Row 1: Borderless #F5F5F7 search bar (12px radius) + single "Filter" button opening FilterSheet.
  * - Row 2: Horizontal category chips (active black fill, inactive #F5F5F7 no border) + 2 tiny Grid/List icons.
  * - Row 3: Thin 1-line tap-to-copy promo banner.
