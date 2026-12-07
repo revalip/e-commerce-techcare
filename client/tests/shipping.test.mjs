@@ -66,3 +66,17 @@ test('getShippingOptions returns calculated pricing for every courier', () => {
     assert.ok(typeof opt.cost === 'number' && opt.cost >= 0);
   }
 });
+
+test('shipping helpers fallback gracefully for missing weight or unknown courier/zone', () => {
+  assert.strictEqual(calculateCartWeightGram([{ jumlah: 2 }]), 2000);
+  const fallback = calculateShippingCost({
+    courierId: 'unknown_courier',
+    zoneId: 'unknown_zone',
+    totalWeightGram: 500,
+    subtotal: 200000
+  });
+  assert.strictEqual(fallback.courier.id, 'jne_reg');
+  assert.strictEqual(fallback.zone.id, 'jabodetabek');
+  assert.strictEqual(fallback.weightKg, 1);
+  assert.strictEqual(fallback.cost, 12000);
+});
