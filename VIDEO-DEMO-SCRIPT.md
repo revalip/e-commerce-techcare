@@ -4,7 +4,7 @@ Panduan lengkap untuk merekam dan mengunggah video presentasi/demo tugas kuliah 
 
 - **Target Durasi:** 4 menit 15 detik (ideal di rentang 3–5 menit)
 - **Resolusi Rekam:** 1920×1080 (Full HD, 30fps)
-- **URL yang Direkam:** URL Live Deploy Netlify / Vercel (bukan `localhost`, agar langsung membuktikan aplikasi sudah online!)
+- **URL yang Direkam:** URL Live Deploy (`https://techcare.lippsrv.my.id` / Netlify / Vercel — bukan `localhost`, agar langsung membuktikan aplikasi sudah online!)
 
 ---
 
@@ -15,7 +15,7 @@ Panduan lengkap untuk merekam dan mengunggah video presentasi/demo tugas kuliah 
   1. Buka URL live TECHCARE di browser dalam ukuran Desktop (`1280px`), perlihatkan Hero Banner, Search Bar, Quick Category Pills, dan Best Sellers.
   2. Tekan `F12` → aktifkan *Device Toolbar* (pilih lebar **360px / iPhone SE**), scroll pelan untuk menunjukkan desain *mobile-first* dan **Bottom Navigation Bar** di bagian bawah layar.
 - **Narasi:**
-  > "Halo Bapak/Ibu Dosen dan teman-teman semua. Perkenalkan, kami dari Kelompok TechCare Program Studi Teknik Informatika. Pada video ini kami akan mendemokan aplikasi web e-commerce **TECHCARE** — platform toko retail IT dan perangkat second berkualitas UMKM untuk brand ASUS, Lenovo, Logitech, Fantech, MSI, dan komponen upgrade RAM/SSD.
+  > "Halo Bapak/Ibu Dosen dan teman-teman semua. Perkenalkan, kami dari Kelompok TechCare Program Studi Teknik Informatika. Pada video ini kami akan mendemokan aplikasi web e-commerce **TECHCARE** — platform toko retail IT dan perangkat second berkualitas UMKM untuk brand ASUS, Lenovo, Logitech, Fantech, MSI, serta komponen upgrade RAM/SSD (Kingston FURY, Foresee, Geonix) dengan total 22 produk terkurasi.
   >
   > Aplikasi ini dirancang dengan pendekatan *mobile-first*. Seperti yang terlihat di tampilan layar HP lebar 360 piksel, navigasi bawah mudah dijangkau ibu jari, kartu produk tersusun rapi 2 kolom, dan tetap responsif saat dibuka di tablet maupun desktop."
 
@@ -88,7 +88,7 @@ Video demo tugas kelompok mata kuliah Pemrograman Web / Rekayasa Perangkat Lunak
 
 TECHCARE adalah platform e-commerce retail IT, perangkat second berkualitas, dan jasa service UMKM dengan pendekatan mobile-first.
 
-🔗 Live Demo: [Tempel URL Netlify / Vercel di sini]
+🔗 Live Demo: https://techcare.lippsrv.my.id
 💻 Repositori GitHub: https://github.com/revalip/e-commerce-techcare
 
 ⏱️ Daftar Isi (Timestamps):
