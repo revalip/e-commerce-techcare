@@ -88,6 +88,7 @@ e-commerce/
 │   │   ├── pages/              # Halaman web (Home, Shop, Detail, Checkout, Orders, Admin, dll)
 │   │   ├── services/           # Abstraksi API Dual-Mode (Standalone Demo + Express/MySQL)
 │   │   └── utils/              # Formatter Rupiah, ongkir & utilitas keamanan
+│   ├── tests/                  # Unit tests (cart, catalog, format, shipping, security)
 │   ├── package.json
 │   └── vite.config.js
 ├── server/                     # Backend Express API & Database MySQL
