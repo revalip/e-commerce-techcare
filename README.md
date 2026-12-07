@@ -4,6 +4,8 @@ Platform webapp e-commerce modern untuk **TECHCARE**, sebuah toko retail & works
 
 Proyek ini dibangun dengan pendekatan *mobile-first* & **PWA**, estetika monokrom minimalis modern, animasi mikro interaktif yang halus (*Framer Motion*), serta arsitektur multi-user berbasis peran (*Guest*, *Buyer*, dan *Admin*).
 
+*(Mendukung lini perangkat bisnis & komponen upgrade termasuk ASUS, Logitech, Lenovo, Fantech, MSI, Apple, Dell, Corsair, Kingston, Samsung, LG, Foresee, dan Geonix).*
+
 > 🌐 **Live Website:** https://techcare.lippsrv.my.id
 
 ---
@@ -12,7 +14,7 @@ Proyek ini dibangun dengan pendekatan *mobile-first* & **PWA**, estetika monokro
 
 ### 1. Pengalaman Belanja Terstruktur (Multiuser Role)
 - **Guest (Tamu)**:
-  - Menjelajahi 15 katalog perangkat IT terkurasi, pencarian *real-time* (pencarian global & kolom pencarian cepat), filter kategori (*Semua*, *Laptop*, *RAM*, *SSD*, *Monitor*, *Aksesori*), serta *Filter Sheet* (merek, rentang harga, favorit, urutkan, dan mode Grid/Daftar).
+  - Menjelajahi 22 katalog perangkat IT terkurasi, pencarian *real-time* (pencarian global & kolom pencarian cepat), filter kategori (*Semua*, *Laptop*, *RAM*, *SSD*, *Monitor*, *Aksesori*), serta *Filter Sheet* (merek, rentang harga, favorit, urutkan, dan mode Grid/Daftar).
   - Melihat detail spesifikasi teknis lengkap, konfigurasi dinamis warna/RAM/SSD, serta standar pengecekan **32 titik QC**.
   - Memasukkan produk ke keranjang belanja (*Cart Drawer*) maupun daftar favorit (*Wishlist Drawer*).
   - **Pelacakan & Privasi Tamu**: Tamu dapat melacak status pesanan memakai nomor invoice/resi dengan penyamaran otomatis data pribadi (*PII masking*), dan wajib masuk/daftar sebelum menyelesaikan checkout.
@@ -173,14 +175,16 @@ npm test         # Menjalankan 16/16 unit test bawaan Node.js
    - **RX7 SATA III (ODM Value Budget):** 128GB (Rp 175rb), 256GB (Rp 285rb), 512GB (Rp 515rb), 1TB (Rp 1.095rb).
    - **KYO Kaizen SATA III (ODM Metal Casing):** 128GB (Rp 195rb), 256GB (Rp 320rb), 512GB (Rp 585rb), 1TB (Rp 1.180rb).
    - **V-GeN Platinum (Brand Terpercaya Garansi 3 Tahun):** 128GB (Rp 245rb), 256GB (Rp 390rb), 512GB (Rp 640rb), 1TB (Rp 1.080rb).
-3. **SSD M.2 NVMe OEM Second Copotan Laptop (Foresee Longsys):**
+3. **SSD M.2 NVMe (OEM Copotan Laptop & Budget Entry):**
    - **Foresee 128GB NVMe PCIe (Health 99-100%):** Rp 350.000 (diskon coret Rp 435.000).
    - **Foresee 256GB NVMe PCIe (Health 99-100%):** Rp 625.000 (diskon coret Rp 750.000).
+   - **Geonix Supersonic1000 128GB NVMe M.2 2280 (Baru, Garansi 5 Tahun):** Rp 275.000 (diskon coret Rp 350.000).
 
 #### 📸 Pembuktian Sumber Aset Foto Fisik Asli (Non-AI Generated & Zero Watermark):
 | Nama Perangkat | Sumber Aset Fisik | Tipe Foto |
 | :--- | :--- | :--- |
 | **Foresee OEM M.2 NVMe SSD** | Dokumentasi unit copotan laptop OEM Lenovo/HP/ASUS (Shopee Verified) | Modul fisik depan M.2 2280 & foto close-up label part number |
+| **Geonix Supersonic1000 128GB NVMe** | Referensi produk resmi Geonix (`sl.bing.net/jRWSrHxGZ4u`) | Foto modul fisik M.2 2280 128GB berlabel spesifikasi & garansi 5 tahun |
 | **Kingston FURY Impact**| Studio Macro Hardware Photography (Wikimedia Commons Archive) | Modul depan (2116x2116) & belakang PCB chip (2599x2599) bersih tanpa watermark toko |
 | **RX7 SATA III SSD** | Tokopedia & Shopee Partner Store (`aphluv / ACECOMPUTER`) | Unit fisik depan & retail box asli |
 | **KYO Kaizen SATA SSD** | Shopee Indonesia Official Partner Listing | Casing metal gunmetal & retail blister pack |

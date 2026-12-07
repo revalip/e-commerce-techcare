@@ -20,6 +20,7 @@ Dokumen ini menjadi panduan kerja tim untuk repositori **`revalip/e-commerce-tec
    npm test
    npm run build
    ```
+6. **Validasi aset produk baru:** Pastikan setiap foto produk baru berada di `client/public/assets/products/` (atau `images/products/`), bebas watermark toko eksternal, dan terdaftar di `client/public/assets/CREDITS.md`.
 
 ---
 
