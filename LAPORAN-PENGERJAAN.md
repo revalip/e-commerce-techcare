@@ -21,7 +21,7 @@ Laporan ringkas hasil audit, penyelesaian fitur, penguatan keamanan, uji *mobile
 
 ## 2. Ringkasan Perubahan Utama
 
-1. **Produk & Katalog:** Menambahkan produk **MSI MAG 341CQP 34"** (`beratGram: 6800`, stok 3) dan `beratGram` pada seluruh 13 produk; menambahkan **filter Brand**, urutan **Terbaru & Rating Tertinggi**, serta proteksi stok habis (`stok === 0`) di kartu dan halaman detail produk.
+1. **Produk & Katalog:** Menambahkan lini lengkap perangkat IT terkurasi hingga 22 produk (termasuk **MSI MAG 341CQP 34"**, **ASUS VivoBook 14 X442UF**, **Kingston FURY**, **Foresee NVMe**, dan **Geonix Supersonic1000 128GB NVMe**) beserta `beratGram` di tiap item; menambahkan **filter Brand**, urutan **Terbaru & Rating Tertinggi**, serta proteksi stok habis (`stok === 0`) di kartu dan halaman detail produk.
 2. **Penjualan & Siklus Status Lengkap:** Melengkapi status pesanan menjadi `Menunggu Bayar` → `Menunggu Verifikasi` → `Dibayar` → `Dikemas & QC` → `Dikirim` → `Selesai` (+ `Dibatalkan`), validasi ketersediaan stok sebelum checkout, pengurangan stok otomatis, pembatalan pesanan dengan **pengembalian stok otomatis**, serta pemfilteran riwayat pesanan milik buyer yang sedang login.
 3. **Pembayaran Lokal Simulasi (QRIS & Transfer Bank):** Menambahkan aset **QRIS TECHCARE** (`client/public/images/qris-techcare.svg`), **Transfer BCA & Mandiri**, **kode unik 3 digit**, **countdown timer batas waktu 24 jam**, tombol salin nominal/rekening, label transparansi mode simulasi, upload bukti bayar, dan **modal preview gambar bukti bayar** bagi Admin.
 4. **Ekspedisi Lokal (Tanpa API Berbayar):** Membuat mesin tarif lokal (`client/src/data/shipping.js`) berisi **8 zona wilayah Indonesia** × **total berat paket (kg)** untuk **JNE Reguler, JNE YES, J&T Express, SiCepat BEST, dan Workshop TECHCARE**, serta input & tampilan nomor resi.
@@ -36,7 +36,7 @@ Laporan ringkas hasil audit, penyelesaian fitur, penguatan keamanan, uji *mobile
 
 | Syarat Dosen | Status | Bukti Implementasi |
 | :--- | :---: | :--- |
-| **Produk:** katalog, pencarian, filter kategori/brand/harga, urutan, detail (galeri, spec, stok), data demo realistis | **LULUS** | `ShopPage.jsx`, `ProductDetailPage.jsx`, `mock.js` (13 produk: ASUS, Lenovo, Logitech, Fantech, MSI, dll.) |
+| **Produk:** katalog, pencarian, filter kategori/brand/harga, urutan, detail (galeri, spec, stok), data demo realistis | **LULUS** | `ShopPage.jsx`, `ProductDetailPage.jsx`, `mock.js` (22 produk: ASUS, Lenovo, Logitech, Fantech, MSI, Foresee, Geonix, dll.) |
 | **Penjualan:** keranjang, checkout, riwayat, status lengkap (menunggu bayar, dibayar, dikemas, dikirim, selesai, batal), stok otomatis | **LULUS** | `CartContext.jsx`, `CheckoutPage.jsx`, `OrderHistoryPage.jsx`, `OrderDetailPage.jsx`, `api.js` |
 | **Pembayaran Lokal (Simulasi):** QRIS & transfer bank, instruksi bayar, kode unik, batas waktu, upload bukti, konfirmasi admin, penjelasan simulasi | **LULUS** | `CheckoutPage.jsx`, `OrderDetailPage.jsx`, `AdminDashboard.jsx`, `qris-techcare.svg`, `README.md` |
 | **Ekspedisi (Opsional):** pilih kurir (JNE/J&T/SiCepat), estimasi ongkir berat/wilayah lokal, input & tampil resi | **LULUS** | `client/src/data/shipping.js`, `CheckoutPage.jsx`, `OrderDetailPage.jsx`, `AdminDashboard.jsx` |
@@ -89,7 +89,7 @@ Laporan ringkas hasil audit, penyelesaian fitur, penguatan keamanan, uji *mobile
 ## 7. Asumsi yang Diambil
 
 1. **Arsitektur Dual-Mode (`demo` sebagai default deploy Netlify/Vercel):** Dipilih agar aplikasi langsung dapat diuji penuh oleh dosen dari tautan hosting SaaS gratis tanpa kendala server backend tidur (*cold start*) atau biaya database MySQL, sementara backend Express + MySQL di `server/` tetap diperbarui dan siap pakai jika ingin di-hosting terpisah (Railway/Render + TiDB/Aiven).
-2. **Katalog Produk:** Mempertahankan desain katalog *Certified Second-Hand & Jasa IT (< Rp 10 Juta)* yang sudah dikembangkan di workspace sambil memastikan seluruh 5 brand utama (**ASUS, Logitech, Lenovo, Fantech, MSI**) lengkap tersedia.
+2. **Katalog Produk:** Mempertahankan desain katalog *Certified Second-Hand & Jasa IT (< Rp 10 Juta)* yang sudah dikembangkan di workspace sambil memastikan seluruh brand utama (**ASUS, Logitech, Lenovo, Fantech, MSI**) beserta opsi upgrade RAM/SSD (**Kingston FURY, Foresee, Geonix**) lengkap tersedia.
 3. **File Lama Tidak Dihapus Tanpa Alasan:** File lama seperti `client/public/images/qris-novaire.svg`, `client/src/data/mockProducts.js`, `client/src/pages/PromoPage.jsx`, dan `nginx/novaire.conf` dibiarkan tetap ada agar tidak merusak referensi eksternal apa pun, sementara seluruh alur aktif sudah diarahkan ke aset TECHCARE terbaru (`qris-techcare.svg`, `mock.js`).
 
 ---
