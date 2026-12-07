@@ -88,7 +88,7 @@ e-commerce/
 │   │   ├── pages/              # Halaman web (Home, Shop, Detail, Checkout, Orders, Admin, dll)
 │   │   ├── services/           # Abstraksi API Dual-Mode (Standalone Demo + Express/MySQL)
 │   │   └── utils/              # Formatter Rupiah, ongkir & utilitas keamanan
-│   ├── tests/                  # Unit tests (cart, catalog, format, shipping, security)
+│   ├── tests/                  # Unit tests (cart, catalog, format, shipping, security, server-security)
 │   ├── package.json
 │   └── vite.config.js
 ├── server/                     # Backend Express API & Database MySQL
@@ -139,7 +139,7 @@ npm run dev      # Frontend aktif di http://localhost:5173
 **Langkah C: Menjalankan Pengujian Otomatis (Test Suite)**
 ```bash
 cd client
-npm test         # Menjalankan 16/16 unit test bawaan Node.js
+npm test         # Menjalankan seluruh unit test suite bawaan Node.js di client/tests/
 ```
 
 #### Matriks Pengujian Otomatis (Automated Unit Testing Matrix):
