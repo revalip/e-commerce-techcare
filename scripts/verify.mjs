@@ -132,9 +132,12 @@ await test('Format IDR, berat, countdown, dan 6 status pesanan utama lengkap', (
 // 4. Catalog Integrity
 await test('Katalog demo mencakup 5 brand utama (ASUS, Logitech, Lenovo, Fantech, MSI) & semua gambar tersedia', () => {
   const brandsJoined = mockProducts.map((p) => p.brand.toUpperCase()).join(' ');
-  for (const requiredBrand of ['ASUS', 'LOGITECH', 'LENOVO', 'FANTECH', 'MSI']) {
+  for (const requiredBrand of ['ASUS', 'LOGITECH', 'LENOVO', 'FANTECH', 'MSI', 'GEONIX']) {
     assert.ok(brandsJoined.includes(requiredBrand), `Brand ${requiredBrand} wajib ada di katalog`);
   }
+
+  const geonixSsd = mockProducts.find((p) => p.id === 21);
+  assert.ok(geonixSsd && geonixSsd.koleksiSlug === 'ssd-storage', 'Produk Geonix 128GB NVMe harus masuk kategori ssd-storage');
 
   for (const p of mockProducts) {
     assert.ok(p.beratGram > 0, `Produk ${p.nama} harus punya beratGram`);

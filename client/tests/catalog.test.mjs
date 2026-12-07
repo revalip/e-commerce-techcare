@@ -101,8 +101,8 @@ test('RAM second products have calibrated market pricing across 8GB-32GB tiers',
 });
 
 test('SATA SSD and RAM products use verified authentic photography assets (.webp / .jpg / .png)', () => {
-  const hardwareItems = mockProducts.filter((p) => [5, 6, 16, 17, 18, 19, 20].includes(p.id));
-  assert.strictEqual(hardwareItems.length, 7, 'Expected 7 hardware products with authentic photos');
+  const hardwareItems = mockProducts.filter((p) => [5, 6, 16, 17, 18, 19, 20, 21].includes(p.id));
+  assert.strictEqual(hardwareItems.length, 8, 'Expected 8 hardware products with authentic photos');
 
   const validPhotoExtensions = ['.jpg', '.jpeg', '.png', '.webp'];
   for (const item of hardwareItems) {
@@ -144,7 +144,10 @@ test('Geonix Supersonic1000 NVMe SSD (id: 21) has valid 128GB M.2 2280 specs and
   assert.ok(geonix, 'Geonix Supersonic1000 NVMe SSD must exist in catalog');
   assert.strictEqual(geonix.brand, 'GEONIX');
   assert.strictEqual(geonix.koleksiSlug, 'ssd-storage');
+  assert.strictEqual(geonix.beratGram, 50, 'Geonix M.2 2280 NVMe weight must be 50 gram');
   assert.strictEqual(geonix.harga, 275000, 'Geonix 128GB NVMe price must be 275.000');
+  assert.strictEqual(geonix.hargaCoret, 350000, 'Geonix 128GB NVMe original price must be 350.000');
+  assert.ok(geonix.garansi.includes('5 Tahun'), 'Geonix warranty label must note 5 Tahun');
   assert.ok(geonix.gambar.includes('/assets/products/geonix-ssd-128gb-nvme.jpg'), 'Missing Geonix 128GB NVMe photo');
   assert.ok(Array.isArray(geonix.specOptions?.ssd) && geonix.specOptions.ssd.some((o) => o.label.includes('128GB')));
 });

@@ -73,3 +73,13 @@ test('calculateSubtotal accurately computes Kingston FURY 512k and Foresee OEM S
   ];
   assert.strictEqual(calculateSubtotal(upgradedBundle), 1475000);
 });
+
+test('calculateSubtotal computes Geonix 128GB NVMe SSD and RAM upgrade bundle accurately', () => {
+  const bundle = [
+    { harga: 275000, ramPriceDelta: 0, ssdPriceDelta: 0, beratGram: 50, quantity: 2 },
+    { harga: 195000, ramPriceDelta: 0, ssdPriceDelta: 0, beratGram: 120, quantity: 1 }
+  ];
+  assert.strictEqual(calculateSubtotal(bundle), 745000);
+  assert.strictEqual(calculateCartWeightGram(bundle), 220);
+  assert.strictEqual(getBillableWeightKg(calculateCartWeightGram(bundle)), 1);
+});
