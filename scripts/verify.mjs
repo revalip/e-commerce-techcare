@@ -33,6 +33,7 @@ import {
 
 import {
   formatIDR,
+  formatDate,
   formatWeight,
   getRemainingTime,
   getStatusBadge
@@ -115,6 +116,7 @@ await test('Kalkulasi berat & ongkir meningkat sesuai berat (kg) dan jarak wilay
 // 3. Formatting & Order Statuses
 await test('Format IDR, berat, countdown, dan 6 status pesanan utama lengkap', () => {
   assert.ok(formatIDR(7850000).includes('7.850.000'));
+  assert.equal(formatDate('invalid-date'), '-');
   assert.equal(formatWeight(1850), '1.9 kg');
   assert.equal(formatWeight(350), '350 gram');
 
@@ -139,8 +141,10 @@ await test('Katalog demo mencakup 5 brand utama (ASUS, Logitech, Lenovo, Fantech
   const geonixSsd = mockProducts.find((p) => p.id === 21);
   assert.ok(geonixSsd && geonixSsd.koleksiSlug === 'ssd-storage', 'Produk Geonix 128GB NVMe harus masuk kategori ssd-storage');
 
+  const validCollectionSlugs = new Set(mockCollections.map((c) => c.slug));
   const seenSlugs = new Set();
   for (const p of mockProducts) {
+    assert.ok(validCollectionSlugs.has(p.koleksiSlug), `Kategori ${p.koleksiSlug} tidak ditemukan di mockCollections`);
     assert.ok(p.slug && !seenSlugs.has(p.slug), `Slug produk ${p.nama} harus ada dan unik`);
     seenSlugs.add(p.slug);
     assert.ok(typeof p.stok === 'number' && p.stok >= 0, `Stok ${p.nama} tidak boleh negatif`);
