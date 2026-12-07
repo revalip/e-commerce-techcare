@@ -717,10 +717,10 @@ export const mockProducts = [
         { label: '128GB NVMe', priceDelta: 0 }
       ],
       tier: [
-        { label: 'PCIe NVMe M.2 2280', priceDelta: 0 }
+        { label: 'PCIe 3.0 NVMe M.2 2280', priceDelta: 0 }
       ]
     },
-    specRangeLabel: '128GB • M.2 2280 NVMe',
+    specRangeLabel: '128GB • M.2 2280 PCIe NVMe',
     deskripsi: 'SSD M.2 2280 NVMe PCIe Geonix seri Supersonic1000 kapasitas 128GB. Cocok untuk upgrade sistem operasi laptop atau PC desktop agar booting Windows dan buka-tutup aplikasi jauh lebih cepat dibanding SSD SATA maupun HDD.',
     fitur: [
       'Model SUPERSONIC1000 Form Factor M.2 2280 PCIe NVMe interface berkecepatan tinggi',
@@ -1125,7 +1125,7 @@ export const mockCollections = [
     id: 3,
     nama: 'SSD & Storage',
     slug: 'ssd-storage',
-    tagline: 'Samsung 990, Foresee NVMe Copotan Laptop & SATA SSD Health 100%',
+    tagline: 'Samsung 990, Foresee & Geonix NVMe 128GB serta SATA SSD Teruji',
     gambar: '/images/products/samsung-990-pro-heatsink.png',
     buttonText: 'LIHAT SSD →'
   },

@@ -23,10 +23,10 @@ const delay = (min = 120, max = 240) => {
   return new Promise((resolve) => setTimeout(resolve, ms));
 };
 
-// Versioned storage keys (v14) cache-busting penambahan produk Geonix Supersonic1000 NVMe 128GB
+// Versioned storage keys (v15) cache-busting produk dan koleksi terbaru (Geonix 128GB NVMe & ASUS VivoBook X442UF)
 const STORAGE_KEYS = {
-  PRODUCTS: 'techcare_products_v14',
-  COLLECTIONS: 'techcare_collections_v13',
+  PRODUCTS: 'techcare_products_v15',
+  COLLECTIONS: 'techcare_collections_v14',
   DISCOUNTS: 'techcare_discounts_v13',
   ORDERS: 'techcare_orders_v13'
 };
