@@ -52,7 +52,7 @@ Laporan ringkas hasil audit, penyelesaian fitur, penguatan keamanan, uji *mobile
 ## 4. Hasil Pengujian (Automated Test, Build & Multi-Viewport Browser)
 
 ### A. Automated Test & Production Build
-- `npm test` (`scripts/verify.mjs`): **8/8 PASS** (hashing SHA-256 + salt, validasi/sanitasi XSS, tabel ongkir 8 zona × 5 kurir, format & 6 status pesanan, integritas 13 produk + 5 brand utama + eksistensi gambar, validasi server).
+- `npm test` (`scripts/verify.mjs`): **8/8 PASS** (hashing SHA-256 + salt, validasi/sanitasi XSS, tabel ongkir 8 zona × 5 kurir, format & 6 status pesanan, integritas katalog hingga 22 produk + brand utama + eksistensi gambar, validasi server).
 - Syntax check seluruh file backend (`server/src/**/*.js` & `server/scripts/seed.js`): **PASS**.
 - `npm run build` (`vite build`): **PASS tanpa error dan tanpa chunk warning** (`vendor-icons` 23 kB, `vendor-react` 134 kB, `vendor-motion` 159 kB, `index` 258 kB).
 
