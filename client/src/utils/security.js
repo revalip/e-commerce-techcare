@@ -7,6 +7,11 @@
  * - Sanitasi teks & validasi input untuk mencegah XSS dan data cacat.
  */
 
+/**
+ * Convert a byte array into a lowercase hexadecimal string.
+ * @param {Uint8Array|number[]} bytes
+ * @returns {string}
+ */
 function bytesToHex(bytes) {
   return Array.from(bytes)
     .map((b) => b.toString(16).padStart(2, '0'))
