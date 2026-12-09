@@ -7,6 +7,7 @@ const productsDir = path.join(uploadsDir, 'products');
 const proofsDir = path.join(uploadsDir, 'proofs');
 const settingsDir = path.join(uploadsDir, 'settings');
 
+// Ensure upload directories exist on startup
 [uploadsDir, productsDir, proofsDir, settingsDir].forEach(dir => {
   if (!fs.existsSync(dir)) {
     fs.mkdirSync(dir, { recursive: true });
