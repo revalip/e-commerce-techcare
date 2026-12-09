@@ -1,6 +1,6 @@
 import { mockProducts, mockCollections } from './mock';
 
-// Re-export catalog & collections from the verified < Rp 10 Juta store data
+// Re-export catalog & collections from the verified < Rp 10 Juta store data (mock.js)
 export const initialProducts = mockProducts;
 export const initialCollections = mockCollections;
 
