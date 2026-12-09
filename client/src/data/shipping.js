@@ -7,6 +7,9 @@
  * Promo UMKM: Gratis ongkir untuk layanan Reguler di Jabodetabek jika subtotal >= Rp 5.000.000
  */
 
+/**
+ * Supported domestic shipping zones with regional rate multipliers.
+ */
 export const SHIPPING_ZONES = [
   { id: 'jabodetabek', label: 'Jabodetabek (DKI Jakarta, Bogor, Depok, Tangerang, Bekasi)', multiplier: 1.0 },
   { id: 'jabar_banten', label: 'Jawa Barat & Banten (Bandung, Cirebon, Serang, dll.)', multiplier: 1.35 },
