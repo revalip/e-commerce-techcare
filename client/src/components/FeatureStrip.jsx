@@ -2,6 +2,7 @@ import React from 'react';
 import { ShieldCheck, CheckCircle2, Truck, CreditCard, ChevronRight } from 'lucide-react';
 import Reveal from './Reveal';
 
+// Store warranty and service assurances displayed on the homepage
 const ASSURANCES = [
   {
     icon: ShieldCheck,
