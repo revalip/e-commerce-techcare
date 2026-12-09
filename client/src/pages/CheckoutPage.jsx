@@ -1,3 +1,4 @@
+// Multi-step checkout page with shipping zone calculation, promo code, and payment simulation
 import React, { useState, useEffect, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
