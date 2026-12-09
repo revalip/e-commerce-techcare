@@ -49,6 +49,12 @@ export function generateSalt(byteLength = 12) {
   return Math.random().toString(36).slice(2) + Date.now().toString(36);
 }
 
+/**
+ * Hash a password with SHA-256 and a random salt (with deterministic fallback).
+ * @param {string} password
+ * @param {string|null} [salt=null]
+ * @returns {Promise<string>}
+ */
 export async function hashPassword(password, salt = null) {
   const usedSalt = salt || generateSalt();
   const payload = `techcare_v4::${usedSalt}::${String(password)}`;
