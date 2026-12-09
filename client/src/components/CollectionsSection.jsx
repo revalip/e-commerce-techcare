@@ -3,6 +3,7 @@ import Reveal from './Reveal';
 
 /**
  * Horizontal scroll-snap category row with large rounded #F5F5F7 cards (no borders, no shadows).
+ * @param {{ collections: Array, onSelectCollection: Function }} props
  */
 export default function CollectionsSection({ collections, onSelectCollection }) {
   return (
