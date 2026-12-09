@@ -12,6 +12,9 @@ const ALLOWED_ORDER_TRANSITIONS = {
   cancelled: []
 };
 
+/**
+ * Fetch admin dashboard overview metrics and recent orders.
+ */
 exports.getOverview = async (req, res) => {
   try {
     const [[revenueRow]] = await pool.query(
