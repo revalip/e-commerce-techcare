@@ -1,3 +1,4 @@
+// Interactive 3D laptop inspection section with expandable feature callouts
 import React, { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence, useScroll, useReducedMotion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
