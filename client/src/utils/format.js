@@ -1,3 +1,8 @@
+/**
+ * Format numeric amount into Indonesian Rupiah (IDR) currency string.
+ * @param {number|string} amount
+ * @returns {string}
+ */
 export function formatIDR(amount) {
   const number = Number(amount) || 0;
   return new Intl.NumberFormat('id-ID', {
