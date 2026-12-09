@@ -6,6 +6,9 @@ import { formatIDR } from '../utils/format';
 import { FREE_SHIPPING_THRESHOLD } from '../data/shipping';
 import { useAuth } from '../context/AuthContext';
 
+/**
+ * Slide-over shopping cart drawer with quantity controls and free-shipping progress.
+ */
 export default function CartDrawer({ onCheckout, onContinueShopping }) {
   const {
     items,
