@@ -3,6 +3,7 @@ import { ChevronDown, ChevronRight } from 'lucide-react';
 
 /**
  * Apple.com/id Footer (#F5F5F7, 12px typography, 5 clean grouped columns + mobile accordions).
+ * @param {{ onNavigate: Function, onSelectCollection?: Function }} props
  */
 export default function Footer({ onNavigate, onSelectCollection }) {
   const [openGroup, setOpenGroup] = useState('belanja');
