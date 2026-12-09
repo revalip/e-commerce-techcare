@@ -44,6 +44,11 @@ export function formatWeight(grams) {
   return `${g} gram`;
 }
 
+/**
+ * Compute remaining time until an ISO deadline timestamp.
+ * @param {string} deadlineIso
+ * @returns {{expired: boolean, text: string, hours: number, minutes: number, seconds: number}|null}
+ */
 export function getRemainingTime(deadlineIso) {
   if (!deadlineIso) return null;
   const diff = new Date(deadlineIso).getTime() - Date.now();
