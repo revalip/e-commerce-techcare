@@ -18,6 +18,12 @@ import { sanitizeText } from '../utils/security';
 const API_MODE = (import.meta.env.VITE_API_MODE || 'demo').toLowerCase();
 const API_URL = import.meta.env.VITE_API_URL || '/api';
 
+/**
+ * Simulate realistic network latency in standalone demo mode.
+ * @param {number} [min=120]
+ * @param {number} [max=240]
+ * @returns {Promise<void>}
+ */
 const delay = (min = 120, max = 240) => {
   const ms = Math.floor(Math.random() * (max - min + 1)) + min;
   return new Promise((resolve) => setTimeout(resolve, ms));
