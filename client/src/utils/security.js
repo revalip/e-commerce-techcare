@@ -68,6 +68,12 @@ export async function hashPassword(password, salt = null) {
   return `fb$${usedSalt}$${fallbackHash(payload)}`;
 }
 
+/**
+ * Verify a plaintext password against a stored salted hash.
+ * @param {string} password
+ * @param {string} storedHash
+ * @returns {Promise<boolean>}
+ */
 export async function verifyPassword(password, storedHash) {
   if (!storedHash || typeof storedHash !== 'string') return false;
   const parts = storedHash.split('$');
