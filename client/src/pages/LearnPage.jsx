@@ -5,6 +5,7 @@ import { Cpu, HardDrive, ShieldCheck, Wrench } from 'lucide-react';
 /**
  * Apple.com/id-grade "Standar QC & Panduan Upgrade" page:
  * Full-width #F5F5F7 editorial hero + borderless #F5F5F7 rounded-[28px] QC tiles + clean CTA.
+ * @param {{ onExploreShop: Function }} props
  */
 export default function LearnPage({ onExploreShop }) {
   const topics = [
