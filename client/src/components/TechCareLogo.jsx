@@ -3,6 +3,7 @@ import React from 'react';
 /**
  * Minimalist TechCare Geometric Monogram Mark (T + C)
  * Matches Apple / Airform Studio palette (#1D2129 charcoal + #9BB0C9 silver-slate).
+ * @param {{ size?: number, dark?: boolean, className?: string }} props
  */
 export default function TechCareLogo({ size = 28, dark = false, className = '' }) {
   return (
