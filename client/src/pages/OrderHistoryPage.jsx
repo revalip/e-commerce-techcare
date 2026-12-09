@@ -4,6 +4,9 @@ import { getOrders } from '../services/api';
 import { useAuth } from '../context/AuthContext';
 import { formatIDR, formatDate } from '../utils/format';
 
+/**
+ * Map order status key to display color, progress bar class, and completion percentage.
+ */
 function getOrderMeta(statusKey) {
   switch (statusKey) {
     case 'completed':
