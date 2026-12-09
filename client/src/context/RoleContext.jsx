@@ -9,6 +9,9 @@ export function RoleProvider({ children }) {
   return <>{children}</>;
 }
 
+/**
+ * Return current user role flags derived from AuthContext.
+ */
 export function useRole() {
   const { user, isAdmin, isBuyer, isGuest, logout } = useAuth();
   return {
