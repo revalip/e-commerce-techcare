@@ -5,6 +5,7 @@ const { optionalAuth, authenticateToken } = require('../middleware/auth');
 const { upload } = require('../middleware/upload');
 const { createRateLimiter } = require('../middleware/security');
 
+// Per-endpoint rate limiters for order creation, lookup, and proof upload
 const createOrderLimiter = createRateLimiter({ windowMs: 15 * 60 * 1000, max: 20 });
 const lookupOrderLimiter = createRateLimiter({ windowMs: 15 * 60 * 1000, max: 60 });
 const proofUploadLimiter = createRateLimiter({ windowMs: 15 * 60 * 1000, max: 15 });
