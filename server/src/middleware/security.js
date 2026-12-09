@@ -73,6 +73,9 @@ function sanitizeText(value, maxLength = 500) {
     .slice(0, maxLength);
 }
 
+/**
+ * Validate basic email address format.
+ */
 function isValidEmail(email) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(email || '').trim());
 }
