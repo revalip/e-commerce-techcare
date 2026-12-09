@@ -61,6 +61,9 @@ function createRateLimiter({ windowMs = 15 * 60 * 1000, max = 30 } = {}) {
   };
 }
 
+/**
+ * Strip HTML angle brackets and javascript: URIs from user input.
+ */
 function sanitizeText(value, maxLength = 500) {
   if (value === null || value === undefined) return '';
   return String(value)
