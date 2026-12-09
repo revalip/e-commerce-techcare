@@ -80,6 +80,9 @@ function isValidEmail(email) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(email || '').trim());
 }
 
+/**
+ * Check whether a value is a positive integer within [1, max].
+ */
 function isPositiveInt(val, max = 1000) {
   const num = Number(val);
   return Number.isInteger(num) && num >= 1 && num <= max;
