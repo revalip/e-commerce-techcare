@@ -135,7 +135,8 @@ export function getBillableWeightKg(totalWeightGram) {
 }
 
 /**
- * Hitung estimasi ongkos kirim berdasarkan kurir, wilayah, berat (gram), dan subtotal
+ * Hitung estimasi ongkos kirim berdasarkan kurir, wilayah, berat (gram), dan subtotal.
+ * @param {{ courierId?: string, zoneId?: string, totalWeightGram?: number, subtotal?: number }} params
  */
 export function calculateShippingCost({ courierId, zoneId = 'jabodetabek', totalWeightGram = 1000, subtotal = 0 }) {
   const courier = COURIERS.find((c) => c.id === courierId) || COURIERS[0];
