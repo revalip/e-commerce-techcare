@@ -3,6 +3,9 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useCart } from '../context/CartContext';
 import { ArrowRight, RotateCcw, CheckCircle2 } from 'lucide-react';
 
+/**
+ * Floating toast notification when an item is added to cart, with undo support.
+ */
 export default function CartToast({ onOpenCart }) {
   const { toast, setToast, undoAddToCart } = useCart();
 
