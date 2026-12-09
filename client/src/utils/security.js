@@ -95,6 +95,11 @@ export function sanitizeText(value, maxLength = 500) {
     .slice(0, maxLength);
 }
 
+/**
+ * Validate email address format.
+ * @param {string} email
+ * @returns {boolean}
+ */
 export function isValidEmail(email) {
   const clean = String(email || '').trim();
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clean);
