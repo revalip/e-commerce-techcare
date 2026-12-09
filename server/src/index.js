@@ -14,6 +14,7 @@ const orderRoutes = require('./routes/orders');
 const settingRoutes = require('./routes/settings');
 const adminRoutes = require('./routes/admin');
 
+// Initialize Express application and port
 const app = express();
 const PORT = process.env.PORT || 4000;
 
