@@ -4,6 +4,7 @@ import { motion, useReducedMotion } from 'framer-motion';
 /**
  * Apple-style scroll reveal:
  * opacity 0 -> 1, y 24 -> 0, 0.7s, cubic-bezier(0.25, 0.1, 0.25, 1), once: true.
+ * Respects user reduced-motion preferences.
  */
 export default function Reveal({
   children,
