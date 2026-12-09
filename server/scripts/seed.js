@@ -4,6 +4,9 @@ const fs = require('fs');
 const path = require('path');
 require('dotenv').config({ path: path.join(__dirname, '../.env') });
 
+/**
+ * Run database schema migration and seed initial demo data.
+ */
 async function seed() {
   console.log('--- TECHCARE Database Migration & Seeder ---');
   const host = process.env.DB_HOST || '127.0.0.1';
