@@ -3,6 +3,9 @@ import { motion } from 'framer-motion';
 import { X, Lock, Mail, User, Phone, Cpu, AlertCircle } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
+/**
+ * Authentication modal supporting login, registration, and demo admin access.
+ */
 export default function AuthModal() {
   const {
     isAuthModalOpen,
