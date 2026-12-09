@@ -4,6 +4,7 @@ const authController = require('../controllers/authController');
 const { authenticateToken } = require('../middleware/auth');
 const { createRateLimiter } = require('../middleware/security');
 
+// Rate limiter for authentication endpoints (30 requests per 15 minutes)
 const authLimiter = createRateLimiter({ windowMs: 15 * 60 * 1000, max: 30 });
 
 router.post('/register', authLimiter, authController.register);
