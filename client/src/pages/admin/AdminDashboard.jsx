@@ -1,3 +1,4 @@
+// Admin dashboard for managing products, orders, discounts, and store settings
 import React, { useState, useEffect, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
