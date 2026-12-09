@@ -36,6 +36,9 @@ function authenticateToken(req, res, next) {
   });
 }
 
+/**
+ * Express middleware that attaches req.user if a valid Bearer token is present.
+ */
 function optionalAuth(req, res, next) {
   const authHeader = req.headers['authorization'];
   const token = authHeader && authHeader.split(' ')[1];
