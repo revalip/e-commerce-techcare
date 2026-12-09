@@ -18,6 +18,10 @@ const dbConfig = {
 let pool = mysql.createPool(dbConfig);
 let isConnected = false;
 
+/**
+ * Verify MySQL pool connectivity and update connection state.
+ * @returns {Promise<boolean>}
+ */
 async function checkDbConnection() {
   try {
     const conn = await pool.getConnection();
