@@ -9,6 +9,7 @@ import {
 
 const AuthContext = createContext();
 
+// Supported API mode ('demo' for localStorage, 'api' for Express backend)
 const API_MODE = (import.meta.env.VITE_API_MODE || 'demo').toLowerCase();
 const API_URL = import.meta.env.VITE_API_URL || '/api';
 
