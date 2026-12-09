@@ -1,3 +1,4 @@
+// Three.js WebGL canvas for rendering the interactive 3D laptop model
 import React, { useEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
