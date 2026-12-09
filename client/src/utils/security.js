@@ -30,6 +30,11 @@ function fallbackHash(str) {
   return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(16).padStart(16, '0');
 }
 
+/**
+ * Generate a cryptographically random hex salt string.
+ * @param {number} [byteLength=12]
+ * @returns {string}
+ */
 export function generateSalt(byteLength = 12) {
   if (typeof crypto !== 'undefined' && crypto.getRandomValues) {
     const arr = new Uint8Array(byteLength);
