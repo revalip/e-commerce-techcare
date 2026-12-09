@@ -4,6 +4,9 @@ import ProductCard from './ProductCard';
 import ProductCardSkeleton from './ProductCardSkeleton';
 import Reveal from './Reveal';
 
+/**
+ * Featured bestsellers grid with loading skeleton fallback.
+ */
 export default function BestsellersSection({
   products,
   loading,
