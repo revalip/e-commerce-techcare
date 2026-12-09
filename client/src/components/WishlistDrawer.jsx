@@ -6,6 +6,9 @@ import { useCart } from '../context/CartContext';
 import { getProducts } from '../services/api';
 import { formatIDR } from '../utils/format';
 
+/**
+ * Slide-over wishlist drawer allowing quick add-to-cart or removal.
+ */
 export default function WishlistDrawer({ onSelectProduct, onExploreShop }) {
   const { wishlistIds, isWishlistOpen, setIsWishlistOpen, removeFromWishlist } = useWishlist();
   const { addToCart } = useCart();
