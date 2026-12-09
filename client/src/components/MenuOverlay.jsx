@@ -1,3 +1,4 @@
+// Full-screen mobile/tablet navigation overlay menu
 import React, { useEffect } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import { X, LogOut } from 'lucide-react';
