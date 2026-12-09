@@ -4,6 +4,9 @@ const { pool } = require('../config/db');
 const { JWT_SECRET } = require('../middleware/auth');
 const { sanitizeText, isValidEmail } = require('../middleware/security');
 
+/**
+ * Register a new customer account with hashed password and JWT token.
+ */
 exports.register = async (req, res) => {
   try {
     const name = sanitizeText(req.body.name, 120);
