@@ -13,6 +13,11 @@ export function formatIDR(amount) {
   }).format(number);
 }
 
+/**
+ * Format an ISO date string into a localized Indonesian date-time string.
+ * @param {string} dateString
+ * @returns {string}
+ */
 export function formatDate(dateString) {
   if (!dateString) return '-';
   const date = new Date(dateString);
