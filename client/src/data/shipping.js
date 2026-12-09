@@ -176,7 +176,8 @@ export function calculateShippingCost({ courierId, zoneId = 'jabodetabek', total
 }
 
 /**
- * Daftar semua kurir dengan kalkulasi harga & estimasi waktu untuk wilayah + berat tertentu
+ * Daftar semua kurir dengan kalkulasi harga & estimasi waktu untuk wilayah + berat tertentu.
+ * @param {{ zoneId?: string, totalWeightGram?: number, subtotal?: number }} params
  */
 export function getShippingOptions({ zoneId = 'jabodetabek', totalWeightGram = 1000, subtotal = 0 }) {
   return COURIERS.map((courier) => ({
