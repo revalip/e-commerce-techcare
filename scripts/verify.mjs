@@ -1,5 +1,5 @@
 /**
- * Automated Verification Suite for TECHCARE E-Commerce
+ * Automated Verification Suite for TECHCARE E-Commerce (run via `npm test`)
  * Tests:
  * 1. Client security utilities (SHA-256 + salt password hash, XSS sanitization, email/phone validation)
  * 2. Local shipping tariff engine (JNE / J&T / SiCepat / Workshop x 8 regions x weight kg + free promo)
