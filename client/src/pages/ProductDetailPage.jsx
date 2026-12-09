@@ -1,3 +1,4 @@
+// Product detail view with variant selection, specs, and add-to-cart
 import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
