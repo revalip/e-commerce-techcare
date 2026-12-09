@@ -1,3 +1,4 @@
+// Homepage flagship product spotlight tiles
 import React from 'react';
 import { mockProducts } from '../data/mock';
 import Reveal from './Reveal';
