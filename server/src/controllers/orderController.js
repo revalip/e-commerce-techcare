@@ -4,6 +4,7 @@ const { pool } = require('../config/db');
 const { sanitizeText, isValidEmail, isPositiveInt } = require('../middleware/security');
 const { proofsDir, verifyImageMagicBytes, safeUnlink } = require('../middleware/upload');
 
+// Domestic shipping zones and regional rate multipliers
 const SHIPPING_ZONES = [
   { id: 'jabodetabek', label: 'Jabodetabek', multiplier: 1.0 },
   { id: 'jabar_banten', label: 'Jawa Barat & Banten', multiplier: 1.35 },
