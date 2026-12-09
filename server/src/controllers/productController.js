@@ -1,6 +1,9 @@
 const { pool } = require('../config/db');
 const { sanitizeText } = require('../middleware/security');
 
+/**
+ * Safely parse a JSON string into an array, returning fallback on error.
+ */
 function safeJsonParse(value, fallback = []) {
   if (typeof value !== 'string') return value || fallback;
   try {
