@@ -4,6 +4,9 @@ import { promoVouchers } from '../data/mockProducts';
 import { formatIDR } from '../utils/format';
 import { useCart } from '../context/CartContext';
 
+/**
+ * Promo & voucher showcase page with copyable discount codes.
+ */
 export default function PromoPage({ products, onSelectProduct, onExploreShop }) {
   const { addToCart } = useCart();
   const [copiedCode, setCopiedCode] = useState('');
