@@ -6,6 +6,7 @@
  * ============================================================================
  */
 
+// Certified pre-owned IT hardware catalog (< Rp 10.000.000)
 export const mockProducts = [
   {
     id: 1,
