@@ -1,3 +1,4 @@
+// Root application shell, routing state, and global providers
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import Lenis from 'lenis';
