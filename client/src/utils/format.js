@@ -68,7 +68,11 @@ export function getRemainingTime(deadlineIso) {
   };
 }
 
-// Map order & payment status to clean Indonesian labels & badges
+/**
+ * Map order & payment status to clean Indonesian labels & Tailwind badge classes.
+ * @param {string} status
+ * @returns {{label: string, bg: string}}
+ */
 export function getStatusBadge(status) {
   switch (status) {
     case 'pending':
