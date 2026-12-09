@@ -1,6 +1,9 @@
 const { pool } = require('../config/db');
 const { sanitizeText } = require('../middleware/security');
 
+/**
+ * Retrieve public payment simulation settings (bank & QRIS info).
+ */
 exports.getPaymentInfo = async (req, res) => {
   try {
     const [rows] = await pool.query('SELECT setting_key, setting_value FROM store_settings');
