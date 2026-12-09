@@ -2,6 +2,9 @@
  * Security middleware & input validation helpers for TECHCARE Backend API
  */
 
+/**
+ * Attach baseline HTTP security headers and strip X-Powered-By.
+ */
 function securityHeaders(req, res, next) {
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('X-Frame-Options', 'DENY');
