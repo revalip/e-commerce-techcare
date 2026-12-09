@@ -8,6 +8,7 @@ import { motion, AnimatePresence, useScroll, useTransform, useReducedMotion } fr
  * - Synchronized Apple iPhone Duo-style subtitle reveal:
  *   "Laptop bekas." -> "Laptop bekas. Rasa baru."
  * - Consistent Apple pill CTAs: "Selengkapnya" (solid blue) + "Beli" (blue outline).
+ * @param {{ onShopClick: Function, onLearnClick: Function, onAboutClick?: Function }} props
  */
 export default function HeroSection({ onShopClick, onLearnClick, onAboutClick }) {
   const darkRef = useRef(null);
