@@ -11,6 +11,7 @@ import MenuOverlay from './MenuOverlay';
  * 44px sticky translucent bar (rgba(255,255,255,.8) + backdrop-blur(20px)),
  * 1px #D2D2D7 bottom hairline ONLY when scrolled.
  * Left: plain text "TechCare" (no box). Right: Search + Bag icon with tiny blue count badge + Hamburger.
+ * @param {{ onNavigate: Function, onQuickSearch?: Function, currentPage: string }} props
  */
 export default function Navbar({ onNavigate, onQuickSearch, currentPage }) {
   const { totalItems, setIsCartOpen } = useCart();
