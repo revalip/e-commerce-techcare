@@ -3,6 +3,9 @@ import { Copy, Check, ArrowUpRight } from 'lucide-react';
 import { formatIDR } from '../utils/format';
 import Reveal from './Reveal';
 
+/**
+ * Active promo code banner with one-click copy-to-clipboard.
+ */
 export default function PromoBannerSection({ discounts = [], onExploreShop }) {
   const [copiedCode, setCopiedCode] = useState('');
 
