@@ -4,6 +4,9 @@ const WishlistContext = createContext();
 
 const STORAGE_KEY_WISHLIST = 'techcare_wishlist_v1';
 
+/**
+ * Provide persistent wishlist state and drawer controls across the app.
+ */
 export function WishlistProvider({ children }) {
   const [wishlistIds, setWishlistIds] = useState(() => {
     try {
