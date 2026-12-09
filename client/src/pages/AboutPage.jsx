@@ -1,3 +1,4 @@
+// TechCare store profile, workshop info, and FAQ page
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Reveal from '../components/Reveal';
