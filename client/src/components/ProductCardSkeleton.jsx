@@ -1,5 +1,8 @@
 import React from 'react';
 
+/**
+ * Loading placeholder skeleton matching ProductCard dimensions.
+ */
 export default function ProductCardSkeleton() {
   return (
     <div className="bg-white rounded-[20px] overflow-hidden border border-[#E2E7EE] flex flex-col">
