@@ -10,6 +10,9 @@ if (!ENV_JWT_SECRET && process.env.NODE_ENV === 'production') {
 // Pada development tanpa .env, buat secret acak per-sesi agar tidak ada hardcoded secret di kode
 const JWT_SECRET = ENV_JWT_SECRET || crypto.randomBytes(32).toString('hex');
 
+/**
+ * Express middleware to verify Bearer JWT token from Authorization header.
+ */
 function authenticateToken(req, res, next) {
   const authHeader = req.headers['authorization'];
   const token = authHeader && authHeader.split(' ')[1];
