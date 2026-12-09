@@ -31,6 +31,11 @@ export function formatDate(dateString) {
   }).format(date);
 }
 
+/**
+ * Format weight in grams into a human-readable grams or kilograms string.
+ * @param {number|string} grams
+ * @returns {string}
+ */
 export function formatWeight(grams) {
   const g = Number(grams) || 0;
   if (g >= 1000) {
