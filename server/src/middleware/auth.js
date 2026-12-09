@@ -54,6 +54,9 @@ function optionalAuth(req, res, next) {
   });
 }
 
+/**
+ * Express middleware that enforces authenticated admin role verified against DB.
+ */
 function requireAdmin(req, res, next) {
   authenticateToken(req, res, async () => {
     if (!req.user || req.user.role !== 'admin') {
