@@ -4,6 +4,9 @@ const CartContext = createContext();
 
 const STORAGE_KEY_CART = 'techcare_cart_state_v2';
 
+/**
+ * Build a unique cart item key from product ID, color, and specification label.
+ */
 function buildVariantKey(itemId, warna, specLabel = '') {
   return `${itemId}__${warna || 'Standard'}__${specLabel || 'Default'}`;
 }
