@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="aluHub" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9ca3af"/>
+      <stop offset="50%" stop-color="#6b7280"/>
+      <stop offset="100%" stop-color="#4b5563"/>
+    </linearGradient>
+    <filter id="shadowHub" x="-10%" y="-15%" width="125%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadowHub)">
+    <!-- Braided Host Cable + USB-C Plug -->
+    <path d="M 88 160 C 48 160, 42 120, 68 96" fill="none" stroke="#374151" stroke-width="8" stroke-linecap="round"/>
+    <rect x="64" y="76" width="24" height="26" rx="5" fill="#4b5563" stroke="#9ca3af" stroke-width="1.5"/>
+    <rect x="70" y="64" width="12" height="14" rx="3" fill="#d1d5db"/>
+    <!-- Aluminum Hub Body -->
+    <rect x="88" y="118" width="212" height="84" rx="14" fill="url(#aluHub)" stroke="#d1d5db" stroke-width="2"/>
+    <!-- Front Ports Strip -->
+    <rect x="104" y="138" width="180" height="44" rx="8" fill="#1f2937"/>
+    <!-- USB-A 3.0 Ports -->
+    <rect x="114" y="149" width="28" height="14" rx="2" fill="#09090b" stroke="#3b82f6" stroke-width="1.5"/>
+    <rect x="148" y="149" width="28" height="14" rx="2" fill="#09090b" stroke="#3b82f6" stroke-width="1.5"/>
+    <!-- HDMI Port -->
+    <polygon points="184,151 214,151 210,164 188,164" fill="#09090b" stroke="#9ca3af" stroke-width="1.5"/>
+    <!-- USB-C PD + SD/TF Slots -->
+    <rect x="222" y="152" width="18" height="9" rx="4.5" fill="#09090b" stroke="#10b981" stroke-width="1.5"/>
+    <rect x="246" y="150" width="28" height="6" rx="1.5" fill="#09090b"/>
+    <rect x="246" y="160" width="20" height="5" rx="1.5" fill="#09090b"/>
+    <!-- Status LED -->
+    <circle cx="286" cy="130" r="3" fill="#34d399"/>
+  </g>
+</svg>

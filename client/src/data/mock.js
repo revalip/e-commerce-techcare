@@ -1277,6 +1277,41 @@ export const mockProducts = [
     isBestseller: false,
     rating: 4.9,
     ulasan: 105
+  },
+  {
+    id: 28,
+    brand: 'UGREEN',
+    nama: 'UGREEN Revodok 7-in-1 USB-C Hub 4K HDMI',
+    slug: 'ugreen-revodok-7in1-usbc-hub',
+    tagline: '4K@60HZ HDMI • 100W PD • ALUMINIUM ALLOY',
+    kondisi: 'Grade A+ • Port Kencang & Normal',
+    garansi: 'Garansi Toko 30 Hari',
+    qcSummary: 'Uji Output HDMI 4K60Hz • PD Pass-Through 100W • Card Reader SD/TF Normal',
+    harga: 345000,
+    hargaCoret: 499000,
+    diskonPersen: 31,
+    stok: 15,
+    beratGram: 160,
+    koleksi: 'Peripherals Second',
+    koleksiSlug: 'peripherals',
+    gambar: [
+      '/images/products/ugreen-revodok-usbc-hub.svg'
+    ],
+    varianWarna: [
+      { nama: 'Space Gray Aluminum', hex: '#6b7280' }
+    ],
+    specRangeLabel: '7-in-1 • 4K60Hz HDMI • PD 100W',
+    deskripsi: 'Adapter USB-C multi-port bodi aluminium yang ringkas untuk MacBook, ThinkPad, maupun ZenBook. Menyediakan output HDMI 4K@60Hz, transfer data USB 3.0 5Gbps, slot SD/TF card reader, serta charging USB-C PD 100W.',
+    fitur: [
+      'Output HDMI mendukung resolusi hingga 4K@60Hz untuk monitor eksternal tajam',
+      'Port USB-C Power Delivery hingga 100W (pass-through aman untuk laptop)',
+      '2 Port USB-A 3.0 + 1 Port USB-C Data dengan kecepatan transfer 5Gbps',
+      'Slot SD & MicroSD Card Reader simultan untuk fotografer & editor',
+      'Garansi Toko TECHCARE 30 Hari'
+    ],
+    isBestseller: false,
+    rating: 4.9,
+    ulasan: 118
   }
 ];
 
