@@ -1242,6 +1242,41 @@ export const mockProducts = [
     isBestseller: false,
     rating: 4.8,
     ulasan: 93
+  },
+  {
+    id: 27,
+    brand: 'STEELSERIES',
+    nama: 'SteelSeries QcK Heavy XXL Gaming Mousepad',
+    slug: 'steelseries-qck-heavy-mousepad',
+    tagline: '900×400MM DESKMAT • 4MM EXTRA THICK • GRADE A+',
+    kondisi: 'Grade A+ • Permukaan Bersih & Rata',
+    garansi: 'Garansi Toko 30 Hari',
+    qcSummary: 'Bebas Kerutan & Gelombang • Karet Bawah Anti-Slip Utuh • Disterilisasi',
+    harga: 425000,
+    hargaCoret: 649000,
+    diskonPersen: 35,
+    stok: 14,
+    beratGram: 850,
+    koleksi: 'Peripherals Second',
+    koleksiSlug: 'peripherals',
+    gambar: [
+      '/images/products/steelseries-qck-heavy-mousepad.svg'
+    ],
+    varianWarna: [
+      { nama: 'Matte Black Cloth', hex: '#18181b' }
+    ],
+    specRangeLabel: '900 × 400 × 4 mm • Micro-Woven',
+    deskripsi: 'Deskmat gaming ukuran XXL ekstra tebal 4mm dengan kain micro-woven QcK untuk akurasi tracking sensor optik dan laser. Sudah dibersihkan higienis tanpa bekas noda dan memiliki alas karet non-slip yang menempel kuat di meja.',
+    fitur: [
+      'Dimensi ekstra luas 900 × 400 mm menampung keyboard dan mouse sekaligus',
+      'Ketebalan 4 mm meredam ketidakrataan permukaan meja dan nyaman di pergelangan',
+      'Kain micro-woven berkerapatan tinggi dioptimalkan untuk DPI rendah maupun tinggi',
+      'Alas karet alami anti-slip menjaga deskmat tidak bergeser saat bermain',
+      'Garansi Toko TECHCARE 30 Hari'
+    ],
+    isBestseller: false,
+    rating: 4.9,
+    ulasan: 105
   }
 ];
 

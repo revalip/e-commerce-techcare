@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="padSurface" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27272a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="shadowPad" x="-10%" y="-15%" width="125%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadowPad)">
+    <!-- Thick 4mm Rubber Base -->
+    <rect x="28" y="94" width="304" height="142" rx="14" fill="#09090b"/>
+    <!-- Micro-woven Cloth Top -->
+    <rect x="28" y="88" width="304" height="138" rx="14" fill="url(#padSurface)" stroke="#3f3f46" stroke-width="2"/>
+    <!-- Subtle Stitched Texture Lines -->
+    <rect x="35" y="95" width="290" height="124" rx="10" fill="none" stroke="#52525b" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+    <!-- SteelSeries Minimal Corner Emblem -->
+    <circle cx="294" cy="192" r="14" fill="#18181b" stroke="#f97316" stroke-width="2"/>
+    <circle cx="294" cy="192" r="5" fill="#f97316"/>
+    <!-- Size Dimension Indicator -->
+    <line x1="48" y1="252" x2="312" y2="252" stroke="#6e6e73" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="180" y="272" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#6e6e73">
+      900 × 400 × 4 mm
+    </text>
+  </g>
+</svg>
