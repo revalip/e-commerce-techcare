@@ -1102,6 +1102,41 @@ export const mockProducts = [
     isBestseller: true,
     rating: 4.9,
     ulasan: 112
+  },
+  {
+    id: 23,
+    brand: 'HYPERX',
+    nama: 'HyperX Cloud III Wired Gaming Headset',
+    slug: 'hyperx-cloud-iii-wired-gaming-headset',
+    tagline: 'DTS HEADPHONE:X • MEMORY FOAM • GRADE A+',
+    kondisi: 'Grade A+ • Earpad Bersih & Utuh',
+    garansi: 'Garansi Toko 30 Hari',
+    qcSummary: 'Driver 53mm Normal Kiri-Kanan • Mic Boom Jernih • Kabel Braided Mulus',
+    harga: 945000,
+    hargaCoret: 1490000,
+    diskonPersen: 37,
+    stok: 7,
+    beratGram: 480,
+    koleksi: 'Peripherals Second',
+    koleksiSlug: 'peripherals',
+    gambar: [
+      '/images/products/hyperx-cloud-iii-headset.svg'
+    ],
+    varianWarna: [
+      { nama: 'Black Red', hex: '#dc2626' }
+    ],
+    specRangeLabel: '53mm Angled Drivers • USB-C / 3.5mm',
+    deskripsi: 'Headset gaming second kondisi mulus dengan driver 53mm berorientasi sudut untuk audio presisi. Bantalan earpad memory foam sudah disterilisasi dan mikrofon noise-cancelling 10mm teruji jernih.',
+    fitur: [
+      'Driver dinamis 53mm yang disetel ulang dengan suara detail & bass seimbang',
+      'Mikrofon 10mm ultra-clear dengan filter pop internal & tombol mute fisik',
+      'Kompatibel multi-platform via jack 3.5mm, USB-C, dan adapter USB-A',
+      'Frame aluminium kokoh dengan busa memory foam empuk nyaman dipakai lama',
+      'Garansi Toko TECHCARE 30 Hari'
+    ],
+    isBestseller: false,
+    rating: 4.9,
+    ulasan: 54
   }
 ];
 
