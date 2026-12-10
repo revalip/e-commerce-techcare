@@ -81,12 +81,12 @@ export default function Navbar({ onNavigate, onQuickSearch, currentPage }) {
   return (
     <>
       <header
-        className={`sticky top-0 z-40 h-11 transition-colors duration-200 ${
+        className={`sticky top-0 z-40 h-11 transition-all duration-300 ${
           searchOpen
-            ? 'bg-white border-b border-transparent'
+            ? 'bg-white/95 backdrop-blur-2xl backdrop-saturate-150 border-b border-transparent'
             : isScrolled
-            ? 'bg-white/80 backdrop-blur-[20px] border-b border-[#D2D2D7]'
-            : 'bg-white/80 backdrop-blur-[20px] border-b border-transparent'
+            ? 'bg-white/65 backdrop-blur-2xl backdrop-saturate-150 border-b border-black/[0.08] shadow-[0_4px_20px_rgba(0,0,0,0.04)]'
+            : 'bg-white/65 backdrop-blur-2xl backdrop-saturate-150 border-b border-black/[0.04]'
         }`}
       >
         <div className="max-w-[1200px] mx-auto px-4 sm:px-6 h-full flex items-center justify-between gap-4">

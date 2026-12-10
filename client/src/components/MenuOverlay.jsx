@@ -104,14 +104,21 @@ export default function MenuOverlay({ isOpen, onClose, onNavigate, currentPage }
           initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={shouldReduceMotion ? { opacity: 0 } : { opacity: 0 }}
-          transition={{ duration: 0.2, ease: [0.25, 0.1, 0.25, 1] }}
-          className="fixed inset-0 z-50 bg-[#F5F5F7] flex flex-col overflow-y-auto"
+          transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
+          className="fixed inset-0 z-50 bg-[#F5F5F7]/82 backdrop-blur-2xl backdrop-saturate-150 flex flex-col overflow-y-auto"
           role="dialog"
           aria-modal="true"
           aria-label="Menu Navigasi Utama"
         >
-          {/* Sticky Top Bar */}
-          <div className="sticky top-0 z-10 bg-[#F5F5F7]/90 backdrop-blur-md border-b border-[#E5E5EA] px-4 sm:px-6">
+          <motion.div
+            initial={shouldReduceMotion ? false : { opacity: 0, y: 24, scale: 0.985 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: 16, scale: 0.985 }}
+            transition={{ type: 'spring', stiffness: 360, damping: 32, mass: 0.85 }}
+            className="flex-1 flex flex-col"
+          >
+          {/* Sticky Frosted Glass Top Bar */}
+          <div className="sticky top-0 z-10 bg-white/70 backdrop-blur-2xl backdrop-saturate-150 border-b border-black/[0.06] px-4 sm:px-6">
             <div className="h-14 flex items-center justify-between max-w-[720px] w-full mx-auto">
               <div className="flex flex-col">
                 <span className="text-[17px] font-semibold tracking-[-0.02em] text-[#1D1D1F] leading-tight">
@@ -246,6 +253,7 @@ export default function MenuOverlay({ isOpen, onClose, onNavigate, currentPage }
               <span>Lulus 32 Titik QC &amp; Garansi Toko 60 Hari</span>
             </div>
           </nav>
+          </motion.div>
         </motion.div>
       )}
     </AnimatePresence>

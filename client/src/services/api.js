@@ -123,6 +123,17 @@ export async function getProducts(filter = {}) {
 }
 
 export async function getProduct(slug) {
+  if (API_MODE === 'api') {
+    try {
+      const res = await fetch(`${API_URL}/products/${encodeURIComponent(slug)}`);
+      const json = await res.json();
+      if (res.ok && json.success && json.product) {
+        return { success: true, data: json.product };
+      }
+    } catch {
+      // Fallback ke data lokal bila API tidak aktif
+    }
+  }
   await delay(120, 220);
   const products = getStored(STORAGE_KEYS.PRODUCTS, mockProducts);
   const product = products.find((p) => p.slug === slug);
@@ -134,6 +145,17 @@ export async function getProduct(slug) {
 }
 
 export async function getCollections() {
+  if (API_MODE === 'api') {
+    try {
+      const res = await fetch(`${API_URL}/products/collections`);
+      const json = await res.json();
+      if (res.ok && json.success && Array.isArray(json.collections)) {
+        return { success: true, data: json.collections };
+      }
+    } catch {
+      // Fallback ke data lokal bila API tidak aktif
+    }
+  }
   await delay(100, 180);
   const collections = getStored(STORAGE_KEYS.COLLECTIONS, mockCollections);
   return { success: true, data: collections };

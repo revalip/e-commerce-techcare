@@ -2,16 +2,59 @@ const { pool } = require('../config/db');
 const { sanitizeText } = require('../middleware/security');
 
 /**
- * Safely parse a JSON string into an array, returning fallback on error.
+ * Safely parse a JSON string into an array or object, returning fallback on error.
  */
 function safeJsonParse(value, fallback = []) {
-  if (typeof value !== 'string') return value || fallback;
+  if (value === null || value === undefined) return fallback;
+  if (typeof value !== 'string') return value;
   try {
-    const parsed = JSON.parse(value);
-    return Array.isArray(parsed) ? parsed : fallback;
+    return JSON.parse(value);
   } catch {
     return fallback;
   }
+}
+
+/**
+ * Normalize a MySQL product row to include both Indonesian frontend fields
+ * (nama, stok, harga, gambar, etc.) and original English DB columns.
+ */
+function mapProductRow(item) {
+  const features = safeJsonParse(item.features, []);
+  const gallery = safeJsonParse(item.gallery_urls, []);
+  const meta = safeJsonParse(item.meta, {});
+  const price = Number(item.price || 0);
+  const originalPrice = item.original_price ? Number(item.original_price) : null;
+  const stock = Number(item.stock ?? 0);
+
+  return {
+    ...item,
+    features: Array.isArray(features) ? features : [],
+    gallery_urls: Array.isArray(gallery) ? gallery : [],
+    price,
+    original_price: originalPrice,
+    stock,
+    // Indonesian frontend fields (matching mockProducts)
+    nama: item.name,
+    harga: price,
+    hargaCoret: originalPrice,
+    diskonPersen: Number(item.discount_percentage || 0),
+    stok: stock,
+    beratGram: Number(item.weight_gram || 1000),
+    koleksi: item.collection_name || '',
+    koleksiSlug: item.collection_slug || '',
+    gambar: Array.isArray(gallery) && gallery.length > 0 ? gallery : (item.image_url ? [item.image_url] : []),
+    deskripsi: item.description || '',
+    fitur: Array.isArray(features) ? features : [],
+    isBestseller: Boolean(item.is_bestseller),
+    kondisi: meta.kondisi || 'Bekas Berkualitas • Lulus 32 Titik QC',
+    garansi: meta.garansi || 'Garansi Toko 60 Hari',
+    qcSummary: meta.qcSummary || 'Lulus 32 Titik QC',
+    varianWarna: Array.isArray(meta.varianWarna) ? meta.varianWarna : [],
+    specOptions: meta.specOptions ?? null,
+    specRangeLabel: meta.specRangeLabel || null,
+    rating: meta.rating || 4.9,
+    ulasan: meta.ulasan || 24
+  };
 }
 
 exports.getAllProducts = async (req, res) => {
@@ -46,16 +89,11 @@ exports.getAllProducts = async (req, res) => {
     } else if (sort === 'price_desc') {
       query += ` ORDER BY p.price DESC`;
     } else {
-      query += ` ORDER BY p.is_bestseller DESC, p.created_at DESC`;
+      query += ` ORDER BY p.is_bestseller DESC, p.id ASC`;
     }
 
     const [products] = await pool.query(query, params);
-
-    const formatted = products.map((item) => ({
-      ...item,
-      features: safeJsonParse(item.features, []),
-      gallery_urls: safeJsonParse(item.gallery_urls, [])
-    }));
+    const formatted = products.map(mapProductRow);
 
     return res.json({ success: true, count: formatted.length, products: formatted });
   } catch (error) {
@@ -82,10 +120,7 @@ exports.getProductBySlug = async (req, res) => {
       return res.status(404).json({ success: false, message: 'Produk tidak ditemukan.' });
     }
 
-    const product = rows[0];
-    product.features = safeJsonParse(product.features, []);
-    product.gallery_urls = safeJsonParse(product.gallery_urls, []);
-
+    const product = mapProductRow(rows[0]);
     return res.json({ success: true, product });
   } catch (error) {
     console.error('getProductBySlug error:', error);
@@ -103,7 +138,15 @@ exports.getCollections = async (req, res) => {
       ORDER BY c.id ASC
     `);
 
-    return res.json({ success: true, collections });
+    const formatted = collections.map((c) => ({
+      ...c,
+      nama: c.name,
+      deskripsi: c.description,
+      gambar: c.image_url,
+      productCount: Number(c.product_count || 0)
+    }));
+
+    return res.json({ success: true, collections: formatted });
   } catch (error) {
     console.error('getCollections error:', error);
     return res.status(500).json({ success: false, message: 'Gagal memuat kategori/koleksi.' });
