@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="armMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3f3f46"/>
+      <stop offset="100%" stop-color="#18181b"/>
+    </linearGradient>
+    <filter id="shadowArm" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadowArm)">
+    <!-- Desk C-Clamp Base -->
+    <rect x="74" y="236" width="68" height="22" rx="6" fill="#27272a" stroke="#52525b" stroke-width="2"/>
+    <rect x="92" y="212" width="32" height="26" rx="4" fill="#18181b"/>
+    <rect x="104" y="258" width="8" height="18" rx="3" fill="#52525b"/>
+    <!-- Lower Arm -->
+    <path d="M 108 216 L 178 148" stroke="url(#armMetal)" stroke-width="22" stroke-linecap="round"/>
+    <circle cx="108" cy="216" r="13" fill="#09090b" stroke="#52525b" stroke-width="2"/>
+    <!-- Elbow Joint -->
+    <circle cx="178" cy="148" r="15" fill="#18181b" stroke="#0071e3" stroke-width="2.5"/>
+    <!-- Upper Gas Spring Arm -->
+    <path d="M 178 148 L 248 92" stroke="url(#armMetal)" stroke-width="18" stroke-linecap="round"/>
+    <!-- VESA Mount Plate -->
+    <g transform="translate(248, 92) rotate(12)">
+      <rect x="-26" y="-26" width="52" height="52" rx="8" fill="#18181b" stroke="#52525b" stroke-width="2.5"/>
+      <circle cx="-15" cy="-15" r="3" fill="#a1a1aa"/>
+      <circle cx="15" cy="-15" r="3" fill="#a1a1aa"/>
+      <circle cx="-15" cy="15" r="3" fill="#a1a1aa"/>
+      <circle cx="15" cy="15" r="3" fill="#a1a1aa"/>
+      <circle cx="0" cy="0" r="8" fill="#27272a" stroke="#0071e3" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

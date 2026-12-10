@@ -1382,6 +1382,41 @@ export const mockProducts = [
     isBestseller: false,
     rating: 4.9,
     ulasan: 88
+  },
+  {
+    id: 31,
+    brand: 'NORTH BAYOU',
+    nama: 'North Bayou NB F80 Gas Spring Monitor Arm',
+    slug: 'north-bayou-nb-f80-monitor-arm',
+    tagline: '17"-30" VESA 75/100 • GAS SPRING • GRADE A+',
+    kondisi: 'Grade A+ • Baut VESA & Kunci L Lengkap',
+    garansi: 'Garansi Toko 30 Hari',
+    qcSummary: 'Hidrolik Gas Spring Kencang • Tilt/Swivel/Rotate Lancar • Clamp Meja Utuh',
+    harga: 315000,
+    hargaCoret: 480000,
+    diskonPersen: 34,
+    stok: 10,
+    beratGram: 2800,
+    koleksi: 'Peripherals Second',
+    koleksiSlug: 'peripherals',
+    gambar: [
+      '/images/products/north-bayou-f80-arm.svg'
+    ],
+    varianWarna: [
+      { nama: 'Anodized Matte Black', hex: '#18181b' }
+    ],
+    specRangeLabel: '17"-30" • Beban 2-9 kg • VESA 75/100',
+    deskripsi: 'Bracket lengan monitor gas spring ergonomis untuk setup meja bersih dan rapi. Mendukung rotasi 360 derajat (landscape ke portrait), manajemen kabel tersembunyi, serta pemasangan C-clamp atau grommet.',
+    fitur: [
+      'Mendukung monitor 17 hingga 30 inci dengan bobot 2–9 kg (VESA 75×75 & 100×100)',
+      'Pegas gas hidrolik mulus untuk atur tinggi, tilt (-30° s/d +85°), dan swivel 180°',
+      'Rotasi penuh 360° memudahkan mode vertikal untuk coding atau membaca dokumen',
+      'Saluran cable management tersembunyi + kelengkapan baut VESA dan kunci L',
+      'Garansi Toko TECHCARE 30 Hari'
+    ],
+    isBestseller: false,
+    rating: 4.9,
+    ulasan: 142
   }
 ];
 
