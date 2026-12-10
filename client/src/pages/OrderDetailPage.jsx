@@ -23,6 +23,11 @@ import { formatIDR, formatDate, formatWeight, getRemainingTime } from '../utils/
 
 const ALLOWED_IMAGE_TYPES = new Set(['image/jpeg', 'image/png', 'image/webp']);
 
+/**
+ * Masks a customer name after the first word for privacy, falling back to 'Pelanggan TechCare' when empty.
+ * @param {string} [name='']
+ * @returns {string}
+ */
 function maskName(name = '') {
   const parts = String(name).trim().split(/\s+/).filter(Boolean);
   if (parts.length === 0) return 'Pelanggan TechCare';
