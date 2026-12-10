@@ -1,0 +1,11 @@
+{
+  "appId": "id.my.lippsrv.techcare",
+  "appName": "TechCare",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

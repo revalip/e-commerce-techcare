@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TechCare</string>
+    <string name="title_activity_main">TechCare</string>
+    <string name="package_name">id.my.lippsrv.techcare</string>
+    <string name="custom_url_scheme">id.my.lippsrv.techcare</string>
+</resources>

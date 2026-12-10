@@ -98,6 +98,10 @@ e-commerce/
 │   └── ecosystem.config.js     # Konfigurasi PM2
 ├── database/                   # Skema SQL MySQL
 ├── scripts/                    # Automated verification test suite (verify.mjs)
+├── apk-project/                # Proyek Android (.apk) berbasis Capacitor (WebView + aset offline)
+│   ├── android/                # Proyek native Android & Gradle
+│   ├── www/                    # Bundle web produksi untuk APK
+│   └── capacitor.config.json   # Konfigurasi appId (id.my.lippsrv.techcare) & skema lokal
 ├── nginx/                      # Konfigurasi vhost reverse proxy
 ├── netlify.toml & vercel.json  # Konfigurasi deploy SaaS
 ├── start-dev.bat               # Skrip 1-klik Windows untuk menjalankan Frontend & Backend
@@ -195,6 +199,39 @@ npm test         # Menjalankan seluruh unit test suite bawaan Node.js di client/
 | **Corsair Vengeance LPX**| Corsair Official Product Gallery CDN & studio photography | Heatsink aluminium anodized black |
 
 Buka peramban Anda di **`http://localhost:5173`**.
+
+---
+
+## 📱 Versi Aplikasi Android (`.apk`) — Capacitor
+
+Selain versi Web/PWA, **TechCare** juga tersedia dalam bentuk aplikasi Android native (`.apk`) menggunakan **Capacitor** (`id.my.lippsrv.techcare`), sehingga seluruh tampilan, animasi Framer Motion, model 3D Three.js, keranjang, checkout QRIS, serta tautan eksternal (WhatsApp & Google Maps) berjalan identik dengan versi webnya.
+
+### Prasyarat Build APK
+- [Node.js](https://nodejs.org/) (v18+)
+- **JDK 21** (atau JDK 17)
+- **Android SDK** (Android Studio / SDK Command-line Tools)
+
+### Cara Build Ulang `.apk` dari Source Code
+```bash
+# 1. (Opsional) Jika ada perubahan di frontend React, build ulang client terlebih dahulu
+cd client
+npm install
+npm run build
+# Salin isi client/dist/ ke apk-project/www/ (tanpa script registrasi service worker)
+
+# 2. Masuk ke folder apk-project dan sinkronisasi aset ke Android
+cd ../apk-project
+npm install
+npx cap sync android
+
+# 3. Build file APK Debug menggunakan Gradle
+cd android
+./gradlew assembleDebug    # Di Windows: .\gradlew.bat assembleDebug
+```
+Hasil file `.apk` akan tersedia di:
+`apk-project/android/app/build/outputs/apk/debug/app-debug.apk`
+
+> 📦 **Unduh APK Siap Pakai:** File rilis `TechCare.apk` dapat diunduh langsung melalui halaman **Releases** di repositori GitHub ini.
 
 ---
 

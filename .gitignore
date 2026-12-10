@@ -33,3 +33,11 @@ client/dist/
 Thumbs.db
 .vscode/
 .idea/
+
+# Android / Capacitor APK build artifacts
+apk-project/node_modules/
+apk-project/android/.gradle/
+apk-project/android/build/
+apk-project/android/app/build/
+apk-project/android/local.properties
+*.apk
