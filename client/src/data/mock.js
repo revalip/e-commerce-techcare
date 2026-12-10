@@ -1207,6 +1207,41 @@ export const mockProducts = [
     isBestseller: false,
     rating: 4.9,
     ulasan: 79
+  },
+  {
+    id: 26,
+    brand: 'LOGITECH',
+    nama: 'Logitech C920 Pro HD 1080p Webcam',
+    slug: 'logitech-c920-pro-hd-webcam',
+    tagline: 'FULL HD 1080P • CARL ZEISS GLASS • GRADE A+',
+    kondisi: 'Grade A+ • Lensa Bening Bebas Jamur',
+    garansi: 'Garansi Toko 30 Hari',
+    qcSummary: 'Autofocus Cepat • Mic Stereo Dual Normal • Klip Monitor Kokoh',
+    harga: 795000,
+    hargaCoret: 1290000,
+    diskonPersen: 38,
+    stok: 8,
+    beratGram: 280,
+    koleksi: 'Peripherals Second',
+    koleksiSlug: 'peripherals',
+    gambar: [
+      '/images/products/logitech-c920-webcam.svg'
+    ],
+    varianWarna: [
+      { nama: 'Graphite Black', hex: '#27272a' }
+    ],
+    specRangeLabel: '1080p 30fps • Dual Stereo Mic',
+    deskripsi: 'Webcam legendaris untuk streaming, meeting Zoom, dan konten kreator dengan lensa kaca 5-elemen Full HD 1080p. Lensa bersih tanpa goresan, autofocus akurat, serta dilengkapi ulir tripod standar 1/4 inci.',
+    fitur: [
+      'Video tajam Full HD 1080p 30fps dengan koreksi cahaya otomatis RightLight 2',
+      'Lensa kaca presisi dengan autofocus halus & bidang pandang 78 derajat',
+      'Dual mikrofon stereo di sisi kiri & kanan untuk tangkapan suara natural',
+      'Klip universal fleksibel untuk monitor/laptop + dukungan tripod',
+      'Garansi Toko TECHCARE 30 Hari'
+    ],
+    isBestseller: false,
+    rating: 4.8,
+    ulasan: 93
   }
 ];
 
