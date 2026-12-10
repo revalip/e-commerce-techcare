@@ -1347,6 +1347,41 @@ export const mockProducts = [
     isBestseller: false,
     rating: 4.8,
     ulasan: 74
+  },
+  {
+    id: 30,
+    brand: '8BITDO',
+    nama: '8BitDo Ultimate 2C Wireless Gaming Controller',
+    slug: '8bitdo-ultimate-2c-wireless-controller',
+    tagline: 'HALL EFFECT STICKS • 1000HZ 2.4G • GRADE A+',
+    kondisi: 'Grade A+ • Bebas Drift & Fullset Dongle',
+    garansi: 'Garansi Toko 30 Hari',
+    qcSummary: 'Uji Kalibrasi 0% Circularity Error • Tombol Bumper L4/R4 Responsif • Baterai Awet',
+    harga: 385000,
+    hargaCoret: 549000,
+    diskonPersen: 30,
+    stok: 11,
+    beratGram: 340,
+    koleksi: 'Peripherals Second',
+    koleksiSlug: 'peripherals',
+    gambar: [
+      '/images/products/8bitdo-ultimate-2c-controller.svg'
+    ],
+    varianWarna: [
+      { nama: 'Dark Slate Blue', hex: '#334155' }
+    ],
+    specRangeLabel: 'Hall Effect • 1000Hz • 2.4G & Kabel',
+    deskripsi: 'Gamepad wireless dengan analog stick & trigger Hall Effect anti-drift serta polling rate 1000Hz via dongle 2.4GHz maupun kabel USB-C. Lengkap dengan tombol ekstra L4/R4 yang bisa di-mapping langsung tanpa software.',
+    fitur: [
+      'Analog stick & trigger Hall Effect presisi tinggi tahan lama bebas stick drift',
+      'Polling rate 1000Hz ultra-responsif pada koneksi 2.4GHz dan kabel USB-C',
+      'Tambahan tombol ekstra L4 & R4 di bagian atas dengan fast-mapping instan',
+      'Kompatibel Windows 10/11 (X-Input) dan Android via Bluetooth',
+      'Garansi Toko TECHCARE 30 Hari'
+    ],
+    isBestseller: false,
+    rating: 4.9,
+    ulasan: 88
   }
 ];
 
