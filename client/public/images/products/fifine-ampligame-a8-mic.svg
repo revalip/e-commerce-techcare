@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="micBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3f3f46"/>
+      <stop offset="50%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+    <linearGradient id="rgbGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <filter id="shadowMic" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadowMic)">
+    <!-- Tripod Base -->
+    <ellipse cx="180" cy="270" rx="58" ry="14" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
+    <rect x="172" y="238" width="16" height="32" rx="4" fill="#27272a"/>
+    <!-- Shock Mount U-Arm -->
+    <path d="M 122 156 L 122 216 Q 122 242, 180 242 Q 238 242, 238 216 L 238 156" fill="none" stroke="#52525b" stroke-width="8" stroke-linecap="round"/>
+    <!-- Pop Filter -->
+    <ellipse cx="132" cy="120" rx="18" ry="38" fill="#18181b" opacity="0.85" stroke="#52525b" stroke-width="2"/>
+    <!-- Condenser Capsule Body -->
+    <rect x="150" y="66" width="60" height="128" rx="30" fill="url(#micBody)" stroke="#52525b" stroke-width="2"/>
+    <!-- RGB Mesh Upper Grille -->
+    <rect x="154" y="70" width="52" height="70" rx="26" fill="url(#rgbGlow)" opacity="0.85"/>
+    <line x1="158" y1="88" x2="202" y2="88" stroke="#09090b" stroke-width="2" opacity="0.5"/>
+    <line x1="156" y1="102" x2="204" y2="102" stroke="#09090b" stroke-width="2" opacity="0.5"/>
+    <line x1="156" y1="116" x2="204" y2="116" stroke="#09090b" stroke-width="2" opacity="0.5"/>
+    <line x1="158" y1="130" x2="202" y2="130" stroke="#09090b" stroke-width="2" opacity="0.5"/>
+    <!-- Gain Knob & Tap Mute -->
+    <circle cx="180" cy="166" r="10" fill="#09090b" stroke="#71717a" stroke-width="2"/>
+    <circle cx="180" cy="66" r="6" fill="#22c55e"/>
+  </g>
+</svg>

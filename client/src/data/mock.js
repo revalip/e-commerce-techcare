@@ -1312,6 +1312,41 @@ export const mockProducts = [
     isBestseller: false,
     rating: 4.9,
     ulasan: 118
+  },
+  {
+    id: 29,
+    brand: 'FIFINE',
+    nama: 'Fifine Ampligame A8 RGB USB Condenser Mic',
+    slug: 'fifine-ampligame-a8-usb-mic',
+    tagline: 'CARDIOID USB-C MIC • SHOCK MOUNT • GRADE A+',
+    kondisi: 'Grade A+ • Pop Filter & Shock Mount Lengkap',
+    garansi: 'Garansi Toko 30 Hari',
+    qcSummary: 'Kapsul Cardioid Jernih • Sensor Tap-to-Mute Aktif • Gain Knob & RGB Normal',
+    harga: 560000,
+    hargaCoret: 850000,
+    diskonPersen: 34,
+    stok: 6,
+    beratGram: 620,
+    koleksi: 'Peripherals Second',
+    koleksiSlug: 'peripherals',
+    gambar: [
+      '/images/products/fifine-ampligame-a8-mic.svg'
+    ],
+    varianWarna: [
+      { nama: 'Matte Black RGB', hex: '#18181b' }
+    ],
+    specRangeLabel: 'USB-C Plug & Play • Cardioid • Tap Mute',
+    deskripsi: 'Mikrofon kondensor USB-C cardioid untuk streaming, podcast, dan voice chat dengan shock mount dan pop filter bawaan. Sensor sentuh tap-to-mute di bagian atas bekerja responsif disertai knob gain fisik di bagian bawah.',
+    fitur: [
+      'Pola tangkap Cardioid fokus suara vokal depan dan meredam bising ruangan',
+      'Tombol sentuh Tap-to-Mute cepat di atas bodi dengan indikator LED status',
+      'Knob kontrol gain mikrofon langsung & jack headphone 3.5mm monitoring zero-latency',
+      'Plug & Play via USB-C ke PC, Mac, maupun PS4/PS5 lengkap dengan shock mount',
+      'Garansi Toko TECHCARE 30 Hari'
+    ],
+    isBestseller: false,
+    rating: 4.8,
+    ulasan: 74
   }
 ];
 
