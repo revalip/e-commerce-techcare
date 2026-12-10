@@ -1172,6 +1172,41 @@ export const mockProducts = [
     isBestseller: false,
     rating: 4.9,
     ulasan: 68
+  },
+  {
+    id: 25,
+    brand: 'KEYCHRON',
+    nama: 'Keychron K2 Pro QMK Wireless Mechanical Keyboard',
+    slug: 'keychron-k2-pro-qmk-wireless-keyboard',
+    tagline: '75% QMK/VIA • HOT-SWAPPABLE • GRADE A+',
+    kondisi: 'Grade A+ • Keycaps PBT Bersih',
+    garansi: 'Garansi Toko 30 Hari',
+    qcSummary: 'Semua Switch & Hot-Swap Socket Normal • Bluetooth 5.1 Multi-Device • Baterai 4000mAh',
+    harga: 1290000,
+    hargaCoret: 1750000,
+    diskonPersen: 26,
+    stok: 5,
+    beratGram: 1250,
+    koleksi: 'Peripherals Second',
+    koleksiSlug: 'peripherals',
+    gambar: [
+      '/images/products/keychron-k2-pro-keyboard.svg'
+    ],
+    varianWarna: [
+      { nama: 'Carbon Black Orange', hex: '#ea580c' }
+    ],
+    specRangeLabel: '75% Layout • QMK/VIA • Mac & Windows',
+    deskripsi: 'Keyboard mekanikal wireless 75% dengan dukungan QMK/VIA dan keycaps Double-Shot PBT profil OSA. Dilengkapi foam peredam internal sehingga suara ketikan lebih padat dan nyaman untuk coding maupun gaming.',
+    fitur: [
+      'Mendukung kustomisasi remap tombol & makro penuh via QMK/VIA',
+      'Koneksi Bluetooth 5.1 hingga 3 perangkat sekaligus serta mode kabel USB-C',
+      'PCB Hot-Swappable 5-pin kompatibel dengan switch mechanical MX populer',
+      'Toggle fisik OS Windows/macOS + keycaps ekstra Command & Option',
+      'Garansi Toko TECHCARE 30 Hari'
+    ],
+    isBestseller: false,
+    rating: 4.9,
+    ulasan: 79
   }
 ];
 
