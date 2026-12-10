@@ -14,6 +14,8 @@ Seluruh aset di folder `client/public/assets/` menggunakan media gratis berlisen
 | `tile-upgrade-pro.jpg` & `tile-keyboard-dark.jpg` | Visual hero gelap "Upgrade RAM & SSD" (PRO) dan "Keyboard Mekanikal" (ASUS ROG Azoth) berlatar hitam murni `#000000` | TechCare Custom Asset (dibuat di Gemini App dari foto katalog lokal) | Proyek TechCare | Lokal (`client/public/assets/`) |
 | `products/hp-elitebook-840-g8.png` | Foto produk HP EliteBook 840 G8 (PNG transparan) | Infinatious (Wikimedia Commons) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:HP_EliteBook_840_G8.png |
 | `products/*.png` (10 file) | Foto katalog produk yang diproses ulang hapus background menjadi PNG transparan (`thinkpad-x1-carbon-front/side`, `macbook-air-m1`, `asus-zenbook-14-oled`, `dell-latitude-7420`, `corsair-vengeance-ram`, `kingston-fury-sodimm-ram`, `lg-ultragear-27-ips`, `fantech-maxfit81-frost`, `msi-mag-341cqp-qd-oled`) | Aset katalog TechCare lokal diproses dengan model U2-NetP / `rembg` ONNX | Proyek TechCare | Lokal (`client/public/images/products/`) |
+| `products/geonix-ssd-128gb-nvme.jpg` | Foto produk Geonix Supersonic1000 128GB M.2 2280 NVMe SSD (`1000x1000`, tanpa watermark toko) | Geonix Product Reference (`sl.bing.net/jRWSrHxGZ4u`) | Referensi Produk Resmi | Lokal (`client/public/assets/products/geonix-ssd-128gb-nvme.jpg`) |
+| `products/asus-vivobook-x442uf.png` | Foto produk ASUS VivoBook 14 X442UF | Aset katalog TechCare lokal | Proyek TechCare | Lokal (`client/public/assets/products/asus-vivobook-x442uf.png`) |
 
 ## Catatan Penggunaan & Penggantian
 - Untuk mengganti video hero dengan rekaman toko asli, cukup timpa `client/public/assets/hero.mp4` (format MP4 H.264, tanpa audio, rasio 16:9).
