@@ -409,6 +409,9 @@ export function AuthProvider({ children }) {
   );
 }
 
+/**
+ * Returns the authentication context value; throws if used outside an AuthProvider.
+ */
 export function useAuth() {
   const context = useContext(AuthContext);
   if (!context) {
