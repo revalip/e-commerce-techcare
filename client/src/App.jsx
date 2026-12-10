@@ -28,6 +28,11 @@ import AdminDashboard from './pages/admin/AdminDashboard';
 import AboutPage from './pages/AboutPage';
 import LearnPage from './pages/LearnPage';
 
+/**
+ * Safely decodes a URI component, returning the original value if decoding fails.
+ * @param {string} val
+ * @returns {string}
+ */
 function safeDecode(val) {
   try {
     return decodeURIComponent(val);
