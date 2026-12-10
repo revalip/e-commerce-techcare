@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="razerBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27272a"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <filter id="shadowRz" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadowRz)">
+    <!-- Speedflex Cable -->
+    <path d="M 180 56 C 180 28, 208 24, 214 10" fill="none" stroke="#18181b" stroke-width="5" stroke-linecap="round"/>
+    <!-- Ergonomic Right-Handed Shell -->
+    <path d="M 178 52 C 224 52, 246 92, 244 166 C 242 238, 214 276, 178 276 C 142 276, 118 240, 120 166 C 122 92, 140 52, 178 52 Z" fill="url(#razerBody)" stroke="#3f3f46" stroke-width="2"/>
+    <!-- Split Click Triggers -->
+    <path d="M 180 52 L 180 128" stroke="#09090b" stroke-width="3"/>
+    <path d="M 124 128 Q 180 134, 240 128" fill="none" stroke="#18181b" stroke-width="2.5"/>
+    <!-- Scroll Wheel -->
+    <rect x="172" y="72" width="16" height="36" rx="8" fill="#18181b" stroke="#22c55e" stroke-width="1.5"/>
+    <line x1="175" y1="82" x2="185" y2="82" stroke="#52525b" stroke-width="2"/>
+    <line x1="175" y1="90" x2="185" y2="90" stroke="#52525b" stroke-width="2"/>
+    <line x1="175" y1="98" x2="185" y2="98" stroke="#52525b" stroke-width="2"/>
+    <!-- Side Thumb Buttons -->
+    <rect x="115" y="136" width="6" height="24" rx="3" fill="#22c55e"/>
+    <rect x="115" y="166" width="6" height="24" rx="3" fill="#3f3f46"/>
+    <!-- Subtle Accent Mark -->
+    <circle cx="180" cy="216" r="11" fill="none" stroke="#22c55e" stroke-width="2" opacity="0.85"/>
+    <path d="M 174 216 L 180 210 L 186 216 L 180 222 Z" fill="#22c55e" opacity="0.85"/>
+  </g>
+</svg>

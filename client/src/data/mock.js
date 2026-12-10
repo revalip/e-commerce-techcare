@@ -1137,6 +1137,41 @@ export const mockProducts = [
     isBestseller: false,
     rating: 4.9,
     ulasan: 54
+  },
+  {
+    id: 24,
+    brand: 'RAZER',
+    nama: 'Razer DeathAdder V3 Wired Gaming Mouse',
+    slug: 'razer-deathadder-v3-wired-mouse',
+    tagline: '59G ULTRALIGHT • FOCUS PRO 30K • GRADE A+',
+    kondisi: 'Grade A+ • PTFE Feet Mulus',
+    garansi: 'Garansi Toko 30 Hari',
+    qcSummary: 'Optical Switch Gen-3 Bebas Double Click • Sensor 30K Akurat • 8000Hz Polling',
+    harga: 780000,
+    hargaCoret: 1190000,
+    diskonPersen: 34,
+    stok: 9,
+    beratGram: 210,
+    koleksi: 'Peripherals Second',
+    koleksiSlug: 'peripherals',
+    gambar: [
+      '/images/products/razer-deathadder-v3-mouse.svg'
+    ],
+    varianWarna: [
+      { nama: 'Matte Black', hex: '#18181b' }
+    ],
+    specRangeLabel: '59g • Focus Pro 30K • 8K Hz',
+    deskripsi: 'Mouse gaming ergonomis super ringan 59 gram dengan sensor optik Focus Pro 30K dan polling rate hingga 8000Hz HyperPolling. Coating matte terawat rapi, bebas kilap berlebih, dan kabel Speedflex lentur.',
+    fitur: [
+      'Bobot ultra-ringan 59g dengan bentuk ergonomis nyaman untuk palm & claw grip',
+      'Sensor optik Razer Focus Pro 30.000 DPI presisi tinggi di berbagai permukaan',
+      'Razer Optical Mouse Switches Gen-3 responsif tanpa risiko double-click',
+      'Kabel Razer Speedflex fleksibel minim hambatan gesekan di mousepad',
+      'Garansi Toko TECHCARE 30 Hari'
+    ],
+    isBestseller: false,
+    rating: 4.9,
+    ulasan: 68
   }
 ];
 
