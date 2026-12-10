@@ -77,6 +77,27 @@ app.get('/api/health', (req, res) => {
   });
 });
 
+// Mobile APK Version Check (for in-app update notifications)
+app.get('/api/app-version', (req, res) => {
+  const versionFile = path.join(__dirname, '../app-version.json');
+  if (fs.existsSync(versionFile)) {
+    try {
+      const data = JSON.parse(fs.readFileSync(versionFile, 'utf8'));
+      return res.json({ success: true, ...data });
+    } catch {
+      // Fallback below
+    }
+  }
+  return res.json({
+    success: true,
+    versionCode: 2,
+    versionName: '1.1.0',
+    apkUrl: 'https://techcare.lippsrv.my.id/downloads/TechCare.apk',
+    notes: 'Versi terbaru aplikasi TechCare Android.',
+    forceUpdate: false
+  });
+});
+
 // Fallback to client index.html for SPA routing
 app.get('*', (req, res, next) => {
   if (req.path.startsWith('/api') || req.path.startsWith('/uploads')) {

@@ -13,6 +13,7 @@ import CartDrawer from './components/CartDrawer';
 import WishlistDrawer from './components/WishlistDrawer';
 import CartToast from './components/CartToast';
 import AuthModal from './components/AuthModal';
+import AppUpdateModal from './components/AppUpdateModal';
 import Footer from './components/Footer';
 import MobileBottomNav from './components/MobileBottomNav';
 
@@ -395,6 +396,7 @@ function MainApp() {
 
       <CartToast onOpenCart={() => setIsCartOpen(true)} />
       <AuthModal />
+      <AppUpdateModal />
       <Footer onNavigate={handleNavigate} onSelectCollection={handleSelectCollection} />
       {currentPage !== 'product-detail' && (
         <MobileBottomNav currentPage={currentPage} onNavigate={handleNavigate} />

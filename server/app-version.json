@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://techcare.lippsrv.my.id/downloads/TechCare.apk",
+  "notes": "Sinkronisasi stok database online, tampilan frosted-glass blur, dan notifikasi update otomatis.",
+  "forceUpdate": false
+}
