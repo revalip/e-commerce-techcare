@@ -1417,6 +1417,41 @@ export const mockProducts = [
     isBestseller: false,
     rating: 4.9,
     ulasan: 142
+  },
+  {
+    id: 32,
+    brand: 'BASEUS',
+    nama: 'Baseus i-Wok3 Asymmetric Screen Light Bar',
+    slug: 'baseus-iwok3-screen-light-bar',
+    tagline: 'ASYMMETRIC OPTICS • CRI 95+ • GRADE A+',
+    kondisi: 'Grade A+ • Mulus Seperti Baru',
+    garansi: 'Garansi Toko 30 Hari',
+    qcSummary: 'Lampu LED Bebas Flicker • Touch Dimming & 3 Warna Cahaya Normal • Klip Magnetik',
+    harga: 295000,
+    hargaCoret: 450000,
+    diskonPersen: 34,
+    stok: 12,
+    beratGram: 520,
+    koleksi: 'Peripherals Second',
+    koleksiSlug: 'peripherals',
+    gambar: [
+      '/images/products/baseus-iwok3-lightbar.svg'
+    ],
+    varianWarna: [
+      { nama: 'Space Black', hex: '#18181b' }
+    ],
+    specRangeLabel: 'USB-C Powered • 2700K-6500K • CRI Ra>95',
+    deskripsi: 'Lampu monitor LED dengan optik asimetris yang hanya menerangi area meja dan keyboard tanpa menimbulkan pantulan silau pada layar monitor. Dilengkapi kontrol sentuh stepless dimming dan 3 pilihan temperatur warna.',
+    fitur: [
+      'Desain optik asimetris menerangi meja kerja tanpa glare atau pantulan di layar',
+      'Indeks rendering warna tinggi Ra>95 bebas flicker untuk kenyamanan mata jangka panjang',
+      '3 mode temperatur warna (Warm 2700K, Natural 4000K, Cool White 6500K) + stepless dimming',
+      'Daya USB-C praktis langsung dari monitor atau adaptor 5V dengan klip penyeimbang magnetik',
+      'Garansi Toko TECHCARE 30 Hari'
+    ],
+    isBestseller: false,
+    rating: 4.9,
+    ulasan: 96
   }
 ];
 
