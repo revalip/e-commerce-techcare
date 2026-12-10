@@ -5,6 +5,7 @@ import { useCart } from '../context/CartContext';
 import { formatIDR } from '../utils/format';
 import { FREE_SHIPPING_THRESHOLD } from '../data/shipping';
 import { useAuth } from '../context/AuthContext';
+import { PRODUCT_IMAGE_FALLBACK, handleProductImageError } from '../utils/imageFallback';
 
 /**
  * Slide-over shopping cart drawer with quantity controls and free-shipping progress.
@@ -157,8 +158,9 @@ export default function CartDrawer({ onCheckout, onContinueShopping }) {
                       <div key={key} className="py-4 flex gap-3.5">
                         <div className="w-20 h-20 bg-[#F5F5F7] rounded-2xl flex items-center justify-center p-2 shrink-0">
                           <img
-                            src={item.gambar}
+                            src={item.gambar || PRODUCT_IMAGE_FALLBACK}
                             alt={item.nama}
+                            onError={handleProductImageError}
                             className="max-h-full max-w-full object-contain"
                           />
                         </div>

@@ -23,6 +23,7 @@ import { mockProducts } from '../data/mock';
 import { useCart } from '../context/CartContext';
 import { useAuth } from '../context/AuthContext';
 import { useWishlist } from '../context/WishlistContext';
+import { PRODUCT_IMAGE_FALLBACK, handleProductImageError } from '../utils/imageFallback';
 
 export default function ProductDetailPage({ product, onBack, onDirectCheckout, onSelectProduct }) {
   const { addToCart } = useCart();
@@ -63,7 +64,7 @@ export default function ProductDetailPage({ product, onBack, onDirectCheckout, o
     }
     return product?.gambar && product.gambar.length > 0
       ? product.gambar
-      : ['/assets/products/thinkpad-x1-carbon-front.png'];
+      : [PRODUCT_IMAGE_FALLBACK];
   }, [activeColorVariant, product]);
 
   const currentMainImage = activeGallery[activeImageIdx] || activeGallery[0];
@@ -221,6 +222,7 @@ export default function ProductDetailPage({ product, onBack, onDirectCheckout, o
                   alt={`${product.nama} - ${selectedColor}`}
                   loading="eager"
                   decoding="async"
+                  onError={handleProductImageError}
                   initial={{ opacity: 0, scale: 0.96 }}
                   animate={{ opacity: 1, scale: isZoomed ? 1.06 : 1 }}
                   exit={{ opacity: 0, scale: 0.96 }}
@@ -248,6 +250,7 @@ export default function ProductDetailPage({ product, onBack, onDirectCheckout, o
                       alt={`${product.nama} ${selectedColor} sudut ${i + 1}`}
                       loading="lazy"
                       decoding="async"
+                      onError={handleProductImageError}
                       className="w-full h-full object-contain"
                     />
                   </button>
@@ -619,8 +622,9 @@ export default function ProductDetailPage({ product, onBack, onDirectCheckout, o
                   >
                     <div className="w-16 h-16 rounded-xl bg-white overflow-hidden shrink-0 flex items-center justify-center">
                       <img
-                        src={item.gambar?.[0] || '/images/products/thinkpad-x1-carbon-front.jpg'}
+                        src={item.gambar?.[0] || PRODUCT_IMAGE_FALLBACK}
                         alt={item.nama}
+                        onError={handleProductImageError}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                       />
                     </div>
@@ -664,6 +668,7 @@ export default function ProductDetailPage({ product, onBack, onDirectCheckout, o
               src={currentMainImage}
               alt={`${product.nama} - ${selectedColor}`}
               onClick={(e) => e.stopPropagation()}
+              onError={handleProductImageError}
               className="max-h-[85vh] max-w-[92vw] object-contain rounded-[24px] bg-white p-6"
             />
           </motion.div>

@@ -3,6 +3,7 @@ import { Tag, Copy, Check, Percent, ArrowRight, ShieldCheck, Clock } from 'lucid
 import { promoVouchers } from '../data/mockProducts';
 import { formatIDR } from '../utils/format';
 import { useCart } from '../context/CartContext';
+import { PRODUCT_IMAGE_FALLBACK, handleProductImageError } from '../utils/imageFallback';
 
 /**
  * Promo & voucher showcase page with copyable discount codes.
@@ -138,8 +139,9 @@ export default function PromoPage({ products, onSelectProduct, onExploreShop }) 
                   className="my-6 h-48 flex items-center justify-center cursor-pointer group-hover:scale-105 transition-transform"
                 >
                   <img
-                    src={p.image_url}
+                    src={p.image_url || PRODUCT_IMAGE_FALLBACK}
                     alt={p.name}
+                    onError={handleProductImageError}
                     className="max-h-full max-w-[85%] object-contain"
                   />
                 </div>

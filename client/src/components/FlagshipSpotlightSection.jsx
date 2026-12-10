@@ -2,6 +2,7 @@
 import React from 'react';
 import { mockProducts } from '../data/mock';
 import Reveal from './Reveal';
+import { handleProductImageError } from '../utils/imageFallback';
 
 /**
  * Apple.com/id Symmetric 50/50 2-Column Alternating Grid (#F5F5F7 and #000000):
@@ -115,6 +116,7 @@ export default function FlagshipSpotlightSection({ onSelectProduct, onSelectColl
                     width={tile.width}
                     height={tile.height}
                     loading="lazy"
+                    onError={handleProductImageError}
                     className={`max-h-full max-w-[90%] object-contain select-none transition-transform duration-300 ${
                       tile.imageZoomClass || 'hover:scale-[1.03]'
                     }`}

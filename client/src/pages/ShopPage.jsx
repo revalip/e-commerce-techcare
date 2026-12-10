@@ -12,6 +12,7 @@ import { getProducts, getCollections, getDiscounts } from '../services/api';
 import { useWishlist } from '../context/WishlistContext';
 import { useCart } from '../context/CartContext';
 import { formatIDR } from '../utils/format';
+import { PRODUCT_IMAGE_FALLBACK, handleProductImageError } from '../utils/imageFallback';
 import ProductCard from '../components/ProductCard';
 import ProductCardSkeleton from '../components/ProductCardSkeleton';
 import FilterSheet from '../components/FilterSheet';
@@ -485,11 +486,12 @@ export default function ShopPage({
                   <div className="flex items-center gap-4 min-w-0">
                     <div className="w-16 h-16 rounded-2xl bg-[#F5F5F7] p-2 flex items-center justify-center shrink-0">
                       <img
-                        src={product.gambar?.[0] || '/assets/products/thinkpad-x1-carbon-front.png'}
+                        src={product.gambar?.[0] || PRODUCT_IMAGE_FALLBACK}
                         alt={product.nama}
                         width={64}
                         height={64}
                         loading="lazy"
+                        onError={handleProductImageError}
                         className="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-[1.04]"
                       />
                     </div>

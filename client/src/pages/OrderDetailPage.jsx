@@ -20,6 +20,7 @@ import {
 } from '../services/api';
 import { useAuth } from '../context/AuthContext';
 import { formatIDR, formatDate, formatWeight, getRemainingTime } from '../utils/format';
+import { PRODUCT_IMAGE_FALLBACK, handleProductImageError } from '../utils/imageFallback';
 
 const ALLOWED_IMAGE_TYPES = new Set(['image/jpeg', 'image/png', 'image/webp']);
 
@@ -352,8 +353,9 @@ export default function OrderDetailPage({ orderNumber, onBackToOrders, onBackToS
               <div className="flex sm:flex-col items-center gap-3 sm:gap-2 shrink-0 bg-[#F5F5F7] sm:bg-transparent p-3 sm:p-0 rounded-[16px]">
                 <div className="w-16 h-16 sm:w-24 sm:h-24 rounded-[16px] bg-white sm:bg-[#F5F5F7] p-2.5 flex items-center justify-center shrink-0">
                   <img
-                    src={primaryItem.gambar || '/assets/products/thinkpad-x1-carbon-front.png'}
+                    src={primaryItem.gambar || PRODUCT_IMAGE_FALLBACK}
                     alt={primaryItem.nama}
+                    onError={handleProductImageError}
                     className="max-h-full max-w-full object-contain"
                   />
                 </div>
@@ -673,8 +675,9 @@ export default function OrderDetailPage({ orderNumber, onBackToOrders, onBackToS
                   <div className="flex items-center gap-3.5 min-w-0">
                     <div className="w-14 h-14 rounded-[14px] bg-[#F5F5F7] p-2 flex items-center justify-center shrink-0">
                       <img
-                        src={item.gambar || '/assets/products/thinkpad-x1-carbon-front.png'}
+                        src={item.gambar || PRODUCT_IMAGE_FALLBACK}
                         alt={item.nama}
+                        onError={handleProductImageError}
                         className="max-h-full max-w-full object-contain"
                       />
                     </div>

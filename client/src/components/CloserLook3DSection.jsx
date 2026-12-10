@@ -2,6 +2,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence, useScroll, useReducedMotion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
+import { handleProductImageError } from '../utils/imageFallback';
 
 const QC_STEPS = [
   {
@@ -123,6 +124,7 @@ export default function CloserLook3DSection() {
                   key={active.id}
                   src={active.image}
                   alt={active.label}
+                  onError={handleProductImageError}
                   initial={shouldReduceMotion ? false : { opacity: 0.25, scale: 1.02 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={shouldReduceMotion ? undefined : { opacity: 0.25 }}
@@ -149,6 +151,7 @@ export default function CloserLook3DSection() {
                 key={active.id}
                 src={active.image}
                 alt={active.label}
+                onError={handleProductImageError}
                 initial={shouldReduceMotion ? false : { opacity: 0.3 }}
                 animate={{ opacity: 1 }}
                 exit={shouldReduceMotion ? undefined : { opacity: 0.3 }}

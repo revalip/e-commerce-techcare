@@ -5,6 +5,7 @@ import { useWishlist } from '../context/WishlistContext';
 import { useCart } from '../context/CartContext';
 import { getProducts } from '../services/api';
 import { formatIDR } from '../utils/format';
+import { PRODUCT_IMAGE_FALLBACK, handleProductImageError } from '../utils/imageFallback';
 
 /**
  * Slide-over wishlist drawer allowing quick add-to-cart or removal.
@@ -136,8 +137,9 @@ export default function WishlistDrawer({ onSelectProduct, onExploreShop }) {
                         className="w-20 h-20 rounded-2xl bg-[#F5F5F7] p-2 flex items-center justify-center shrink-0 cursor-pointer"
                       >
                         <img
-                          src={product.gambar?.[0]}
+                          src={product.gambar?.[0] || PRODUCT_IMAGE_FALLBACK}
                           alt={product.nama}
+                          onError={handleProductImageError}
                           className="max-h-full max-w-full object-contain"
                         />
                       </button>

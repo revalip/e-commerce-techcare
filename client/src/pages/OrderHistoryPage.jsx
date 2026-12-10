@@ -3,6 +3,7 @@ import { Package, Search, ChevronRight, AlertCircle, Lock, X } from 'lucide-reac
 import { getOrders } from '../services/api';
 import { useAuth } from '../context/AuthContext';
 import { formatIDR, formatDate } from '../utils/format';
+import { PRODUCT_IMAGE_FALLBACK, handleProductImageError } from '../utils/imageFallback';
 
 /**
  * Map order status key to display color, progress bar class, and completion percentage.
@@ -321,8 +322,9 @@ export default function OrderHistoryPage({ onSelectOrder, onBackToShop }) {
                         {firstItem && (
                           <div className="w-[72px] h-[72px] sm:w-20 sm:h-20 rounded-[16px] bg-[#F5F5F7] p-2.5 flex items-center justify-center shrink-0">
                             <img
-                              src={firstItem.gambar || '/assets/products/thinkpad-x1-carbon-front.png'}
+                              src={firstItem.gambar || PRODUCT_IMAGE_FALLBACK}
                               alt={firstItem.nama}
+                              onError={handleProductImageError}
                               className="max-h-full max-w-full object-contain"
                             />
                           </div>

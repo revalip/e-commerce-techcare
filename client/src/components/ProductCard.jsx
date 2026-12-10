@@ -3,6 +3,7 @@ import { Heart, Check } from 'lucide-react';
 import { formatIDR } from '../utils/format';
 import { useCart } from '../context/CartContext';
 import { useWishlist } from '../context/WishlistContext';
+import { PRODUCT_IMAGE_FALLBACK, handleProductImageError } from '../utils/imageFallback';
 
 /**
  * Clean Apple-Style Product Card (v2):
@@ -27,7 +28,7 @@ export default function ProductCard({ product, onSelect }) {
   const images =
     product.gambar && product.gambar.length > 0
       ? product.gambar
-      : ['/assets/products/thinkpad-x1-carbon-front.png'];
+      : [PRODUCT_IMAGE_FALLBACK];
 
   const handleAdd = (e) => {
     e.stopPropagation();
@@ -70,6 +71,7 @@ export default function ProductCard({ product, onSelect }) {
           height={360}
           loading="lazy"
           decoding="async"
+          onError={handleProductImageError}
           className="max-h-full max-w-[86%] sm:max-w-[88%] object-contain select-none transition-transform duration-300 group-hover:scale-[1.04]"
         />
       </div>

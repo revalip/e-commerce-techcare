@@ -35,6 +35,7 @@ import {
 } from '../data/shipping';
 import { validateDiscount, createOrder } from '../services/api';
 import Reveal from '../components/Reveal';
+import { PRODUCT_IMAGE_FALLBACK, handleProductImageError } from '../utils/imageFallback';
 
 export default function CheckoutPage({ onBackToCart, onOrderCompleted }) {
   const { items, subtotal, clearCart } = useCart();
@@ -917,7 +918,7 @@ export default function CheckoutPage({ onBackToCart, onOrderCompleted }) {
                 {items.map((it) => (
                   <div key={it.variantKey || it.id} className="flex items-center gap-3">
                     <div className="w-12 h-12 rounded-2xl bg-white p-1.5 flex items-center justify-center shrink-0">
-                      <img src={it.gambar} alt={it.nama} className="max-h-full max-w-full object-contain" />
+                      <img src={it.gambar || PRODUCT_IMAGE_FALLBACK} alt={it.nama} onError={handleProductImageError} className="max-h-full max-w-full object-contain" />
                     </div>
                     <div className="min-w-0 flex-1">
                       <p className="text-[13px] font-semibold text-[#1D1D1F] truncate">{it.nama}</p>

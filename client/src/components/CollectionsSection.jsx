@@ -1,5 +1,6 @@
 import React from 'react';
 import Reveal from './Reveal';
+import { PRODUCT_IMAGE_FALLBACK, handleProductImageError } from '../utils/imageFallback';
 
 /**
  * Horizontal scroll-snap category row with large rounded #F5F5F7 cards (no borders, no shadows).
@@ -29,11 +30,12 @@ export default function CollectionsSection({ collections, onSelectCollection }) 
               >
                 <div className="bg-[#F5F5F7] rounded-[28px] aspect-square flex items-center justify-center p-6 overflow-hidden">
                   <img
-                    src={col.gambar}
+                    src={col.gambar || PRODUCT_IMAGE_FALLBACK}
                     alt={col.nama}
                     width={320}
                     height={320}
                     loading="lazy"
+                    onError={handleProductImageError}
                     className="max-h-[80%] max-w-[80%] object-contain transition-transform duration-300 group-hover:scale-[1.05]"
                   />
                 </div>

@@ -47,6 +47,7 @@ import {
 import { formatIDR, formatDate, formatWeight, getStatusBadge } from '../../utils/format';
 import { useAuth } from '../../context/AuthContext';
 import Reveal from '../../components/Reveal';
+import { PRODUCT_IMAGE_FALLBACK, handleProductImageError } from '../../utils/imageFallback';
 
 const IMAGE_PRESETS = [
   { label: 'Laptop ThinkPad X1 Carbon', value: '/images/products/thinkpad-x1-carbon-front.jpg' },
@@ -964,8 +965,9 @@ export default function AdminDashboard({ onBackToShop }) {
                         <div className="flex items-center gap-3">
                           <div className="w-11 h-11 rounded-[12px] bg-[#F5F5F7] p-1.5 flex items-center justify-center shrink-0">
                             <img
-                              src={p.gambar?.[0]}
+                              src={p.gambar?.[0] || PRODUCT_IMAGE_FALLBACK}
                               alt={p.nama}
+                              onError={handleProductImageError}
                               className="max-h-full max-w-full object-contain"
                             />
                           </div>
@@ -1055,8 +1057,9 @@ export default function AdminDashboard({ onBackToShop }) {
                     <div className="flex items-center gap-3.5 min-w-0">
                       <div className="w-12 h-12 rounded-[14px] bg-[#F5F5F7] p-2 flex items-center justify-center shrink-0">
                         <img
-                          src={col.gambar}
+                          src={col.gambar || PRODUCT_IMAGE_FALLBACK}
                           alt={col.nama}
+                          onError={handleProductImageError}
                           className="max-h-full max-w-full object-contain"
                         />
                       </div>
