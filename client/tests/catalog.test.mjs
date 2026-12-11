@@ -168,6 +168,7 @@ test('ASUS VivoBook 14 X442UF (id: 22) has valid specs, 3.200.000 price, and aut
   assert.strictEqual(asus.koleksiSlug, 'laptop-second');
   assert.strictEqual(asus.harga, 3200000, 'ASUS VivoBook 14 X442UF price must be 3.200.000');
   assert.ok(asus.gambar.includes('/assets/products/asus-vivobook-x442uf.png'), 'Missing ASUS VivoBook 14 X442UF photo');
+  assert.ok(Array.isArray(asus.varianWarna) && asus.varianWarna.length >= 4, 'ASUS VivoBook 14 X442UF must have at least 4 color variants');
 });
 
 test('all catalog image assets exist on disk with zero external store watermarks or invalid paths', () => {
