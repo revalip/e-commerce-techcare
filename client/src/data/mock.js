@@ -762,30 +762,6 @@ export const mockProducts = [
         gallery: [
           '/assets/products/asus-vivobook-x442uf.png'
         ]
-      },
-      {
-        nama: 'Icicle Gold',
-        hex: '#d4af37',
-        gambar: '/assets/products/asus-vivobook-x442uf.png',
-        gallery: [
-          '/assets/products/asus-vivobook-x442uf.png'
-        ]
-      },
-      {
-        nama: 'Pearl White',
-        hex: '#f3f4f6',
-        gambar: '/assets/products/asus-vivobook-x442uf.png',
-        gallery: [
-          '/assets/products/asus-vivobook-x442uf.png'
-        ]
-      },
-      {
-        nama: 'Matte Black',
-        hex: '#18181b',
-        gambar: '/assets/products/asus-vivobook-x442uf.png',
-        gallery: [
-          '/assets/products/asus-vivobook-x442uf.png'
-        ]
       }
     ],
     specOptions: {
